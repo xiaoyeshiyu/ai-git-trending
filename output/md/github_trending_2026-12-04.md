@@ -30,7 +30,7 @@
 
 ---
 
-### ✨ bitcoin/bitcoin (90885★)
+### ✨ bitcoin/bitcoin (91007★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -49,7 +49,7 @@
 
 ---
 
-### ✨ thesysdev/openui (16769★)
+### ✨ thesysdev/openui (17142★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -68,7 +68,7 @@
 
 ---
 
-### ✨ andrewyng/openworker (20199★)
+### ✨ andrewyng/openworker (20385★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -87,7 +87,7 @@
 
 ---
 
-### ✨ Universidade-Livre/ciencia-da-computacao (21212★)
+### ✨ Universidade-Livre/ciencia-da-computacao (21296★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -106,7 +106,7 @@
 
 ---
 
-### ✨ ravindu644/Droidspaces-OSS (2905★)
+### ✨ ravindu644/Droidspaces-OSS (3052★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -125,7 +125,7 @@
 
 ---
 
-### ✨ Infisical/infisical (31115★)
+### ✨ Infisical/infisical (31320★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
