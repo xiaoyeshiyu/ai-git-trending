@@ -1,6 +1,73 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
+### ✨ Infisical/infisical (31757★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[Infisical/infisical](https://github.com/Infisical/infisical)
+
+
+---
+
+### ✨ jundot/omlx (18893★)
+
+> **一句话**：oMLX 让 Apple Silicon Mac 在本机运行 OpenAI 兼容的 LLM/VLM 推理服务，并通过 macOS 菜单栏管理模型加载、缓存、下载和服务状态。
+
+- **它是什么**：oMLX 是面向 M1/M2/M3/M4 Mac 的本地大模型推理服务器，支持文本 LLM、视觉语言模型、OCR、Embedding 和 Reranker。它提供 macOS 原生菜单栏应用、Web Admin Dashboard 和 CLI，可以从 HuggingFace 下载 MLX 模型、管理模型加载/卸载、设置别名与采样参数，并暴露 `http://localhost:8000/v1` 这样的 OpenAI 兼容接口。
+- **能解决什么痛点**：本地跑大模型时，开发者常常要在“方便管理”和“可控配置”之间取舍，oMLX 把模型目录、启动停止、内存限制、模型 pin 住、TTL 自动卸载和服务监控集中到菜单栏与后台面板里。长上下文或工具调用场景下，重复 prefill 会很慢，它通过热内存 + SSD 冷层 KV Cache 复用历史上下文，减少重复计算。
+- **适合谁用**：适合在 Apple Silicon Mac 上本地运行 Claude Code、OpenCode、Codex、Copilot 等开发代理的工程师。也适合需要离线或局域网部署 OpenAI 兼容推理接口的个人开发者、AI 应用原型开发者和 macOS 重度用户。
+- **怎么上手**：最简单方式是下载 Releases 里的 `.dmg` 拖到 Applications；如果使用 Homebrew，可执行：`brew tap jundot/omlx https://github.com/jundot/omlx && brew install jundot/omlx/omlx && omlx start`。
+- **可以用在哪些场景**：本机启动一个 OpenAI 兼容接口，给 Claude Code、OpenCode、Codex 等工具接入本地模型；在 Admin Dashboard 里下载和切换多个 MLX 模型，按项目需要设置不同 profile；在 Mac 上运行 VLM/OCR 模型，处理带图片输入的聊天、识别和工具调用流程。
+- **技术看点**：核心设计是连续批处理和分层 KV Cache：热数据留在 RAM，冷数据以 safetensors 形式落到 SSD，命中前缀时可恢复缓存而不是重新计算。项目还针对 Apple Silicon/MLX 做了模型族优化，例如 Qwen MoE、Qwen3.5 MTP、VLM patch embedding 和部分原生 Metal custom kernels。
+- **近期动向与发展方向**：最近 20 条提交几乎都集中在 2026-08-16 到 2026-08-17，活跃度很高，且刚完成 0.6.0 发布。近期重点明显偏向稳定性和性能：大量修复 cluster 版本校验、macOS 重启预算、HF 缓存模型发现、chat template、tool calling、VLM/MTP 权重加载等问题，同时继续推进 Qwen、DeepSeek、VLM-MTP 等模型族的推理加速与批处理优化。
+- **同类对比**：README 没有直接点名竞品，但它的差异点很明确：不是单纯的命令行推理框架，而是把 Apple Silicon 本地推理、OpenAI 兼容服务、菜单栏管理、Admin Dashboard、模型下载、分层 KV Cache 和多模型生命周期管理打包在一起。
+- **注意事项**：项目创建时间为 2026-02-13，更新很频繁、贡献者数量多，但 888 个 open issues 也说明功能面较大，仍处在快速迭代期，升级时要关注 release notes。运行环境要求较窄：macOS 15.0+、Apple Silicon、Python 3.11-3.13；GLM-5.2、MiniMax M3、Qwen3.5 等模型族的原生 custom kernels 需要完整 Xcode 或官方 DMG，否则可能退回慢得多的通用路径。
+
+- **GitHub**：[jundot/omlx](https://github.com/jundot/omlx)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：在 Mac 工具与 AI/MLOps 社区里属于高影响力独立开发者，凭借爆款开源项目获得了显著关注和传播。
+**技术栈偏好**：明显偏向 Python 生态，同时覆盖 C++，技术重心集中在机器学习工程、AI 工具链和 macOS 相关开发。
+**核心领域**：主要聚焦 AI 工具、数据/机器学习工程，以及面向 Mac 的实用型开源软件。
+
+---
+
+### ✨ unslothai/unsloth (70924★)
+
+> **一句话**：在个人电脑上下载模型、打开聊天与 API 服务、微调 LLM 或扩散模型，并把本地模型接入 Claude Code、Codex 等智能体的桌面化 AI 工作台。
+
+- **它是什么**：Unsloth 覆盖了本地模型的运行、训练和部署：既有免配置的 Tauri 桌面应用，也提供 Web 版 Studio 和 Python 代码库。它可运行 LLM、图像/视频扩散、嵌入和音频模型，支持 LoRA、QLoRA、全量微调、强化学习、DPO、GRPO 等训练方式，并可导出 GGUF、FP8、NVFP4 等格式。
+- **能解决什么痛点**：一是开发者在 Windows、macOS、Linux、NVIDIA、AMD、Intel 等不同软硬件组合上部署本地模型时，常需要分别处理推理后端、驱动和环境依赖；Unsloth 将这些选择收敛到安装器和 Studio 设置中。二是本地模型通常难以直接接入编码智能体和现有应用，它提供 OpenAI 兼容 API，以及 `unsloth start` 命令来连接 Claude Code、Codex、MCP 等工具。
+- **适合谁用**：需要在自有硬件上进行模型推理、微调或数据准备的 AI 应用开发者；希望用本地模型驱动 Claude Code、Codex 等编码智能体，同时避免把代码和上下文发送到第三方模型服务的工程团队。
+- **怎么上手**：macOS、Linux 或 WSL 可执行 `curl -fsSL https://unsloth.ai/install.sh | sh`，随后运行 `unsloth studio -p 8888` 启动本地 Studio。
+- **可以用在哪些场景**：在内网部署 OpenAI 兼容的本地推理接口，供内部应用调用；用 PDF、CSV、DOCX 构建训练数据后，对领域模型进行 LoRA/QLoRA 微调；在本机启动 GGUF 模型，再让 Claude Code 或 Codex 将其作为本地子智能体使用；在 AMD 或 Intel GPU 设备上通过 Vulkan 运行 GGUF 聊天推理。
+- **技术看点**：项目将桌面端、Web Studio 与 Python Core 三种交付形态放在同一产品体系内，兼顾非编程用户和代码集成需求。硬件适配范围较广，覆盖 CUDA、ROCm、Metal、Vulkan 与 CPU，并允许切换 llama.cpp 的 GGUF 推理后端。
+- **近期动向与发展方向**：最近 20 条提交集中在同一天，开发活跃度很高。重点包括 Studio 模型选择器与外部 Provider 工具调用、图像和视频加载时的 GPU 选择、桌面端登录自启、主窗口关闭后的后台运行，以及 Windows/macOS 安装与启动稳定性；同时修复前端契约测试、CUDA/HIP 上下文占用和杀毒软件误报，说明团队当前正在强化跨平台桌面产品的可用性与发布质量。
+- **同类对比**：README 未明确列出直接竞品。其差异化方向是把本地推理、训练、模型导出、数据处理和智能体接入整合进一个跨平台桌面与 Web 工作流，而不只提供单一推理服务器或训练脚本。
+- **注意事项**：Studio 仍标注为 Beta，且仓库有 1111 个开放 Issue，跨平台、GPU 驱动和模型后端组合较多时仍可能遇到兼容性问题。项目创建于 2023 年末、更新非常频繁，安装器和桌面端功能迭代快，升级前应关注版本说明与本地模型、环境配置的兼容性；通过 Cloudflare 暴露远程访问时，README 明确提示需妥善保管访问链接和 API Key，因为远程用户可能调用模型并执行代码。
+
+- **GitHub**：[unslothai/unsloth](https://github.com/unslothai/unsloth)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：Unsloth AI 凭借高星标核心项目在本地大模型训练与优化社区中具备显著影响力。
+**技术栈偏好**：以 Python 和 Jupyter Notebook 为主，辅以 C++，偏向 AI 模型训练、实验与底层推理优化。
+**核心领域**：主要聚焦本地化大语言模型的高效训练、微调与运行。
+
+---
+
 ### ✨ mattpocock/skills (269436★)
 
 > **一句话**：把需求澄清、规格拆解、测试驱动开发和代码审查等工程习惯，整理成可安装到 AI 编程代理中的一组技能。
@@ -30,7 +97,7 @@
 
 ---
 
-### ✨ bitcoin/bitcoin (91111★)
+### ✨ bitcoin/bitcoin (91230★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -49,11 +116,11 @@
 
 ---
 
-### ✨ thesysdev/openui (17433★)
+### ✨ Niko1221/Strata (51711★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：The Open Standard for Generative UI
+- **它是什么**：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -63,103 +130,40 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[thesysdev/openui](https://github.com/thesysdev/openui)
+- **GitHub**：[Niko1221/Strata](https://github.com/Niko1221/Strata)
 
 
 ---
 
-### ✨ andrewyng/openworker (20533★)
+### ✨ ggml-org/llama.cpp (115684★)
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+> **一句话**：llama.cpp 让大语言模型以 GGUF 等本地模型文件的形式，直接在 C/C++ 程序、命令行或 OpenAI 兼容服务里运行，并尽量榨干 CPU、GPU 和移动芯片的推理性能。
 
-- **它是什么**：No description provided.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+- **它是什么**：llama.cpp 是一个用 C/C++ 实现的大语言模型推理项目，目标是在本地和云端用尽量少的依赖运行 LLM。它支持命令行推理、OpenAI 兼容 API 服务、Docker、预编译二进制包，也能直接从 Hugging Face 下载 GGUF 模型运行。项目覆盖大量文本模型和多模态模型，并围绕 ggml 生态持续扩展算子、量化格式和硬件后端。
 
-- **GitHub**：[andrewyng/openworker](https://github.com/andrewyng/openworker)
+- **能解决什么痛点**：开发者想在本机、边缘设备或私有服务器上跑 LLM 时，经常会遇到 Python 依赖重、部署链路复杂、显存不够的问题；llama.cpp 提供低依赖的 C/C++ 推理路径，并支持多种低比特量化来降低内存占用。另一个痛点是硬件差异大：Apple Silicon、x86、NVIDIA、AMD、Vulkan、SYCL、WebGPU 等环境各有坑，llama.cpp 把这些后端能力集中到同一个推理框架里。
 
+- **适合谁用**：适合需要把 LLM 嵌入桌面应用、CLI、边缘设备或私有后端服务的 C/C++、系统和后端开发者。也适合做本地 AI 助手、离线推理、模型量化验证、多硬件性能测试的 AI 工程师和独立开发者。
 
----
+- **怎么上手**：最小运行方式可以直接用 Hugging Face 模型启动命令行或服务：`llama-cli -hf ggml-org/gemma-3-1b-it-GGUF`；如果要启动 OpenAI 兼容 API 服务，可用：`llama-server -hf ggml-org/gemma-3-1b-it-GGUF`。
 
-### ✨ Universidade-Livre/ciencia-da-computacao (21357★)
+- **可以用在哪些场景**：可以用来在公司内网部署私有 LLM API，避免把提示词和业务数据发到外部服务。也可以嵌入桌面端或开发者工具，实现本地代码补全、FIM 补全和离线问答。还适合在消费级 GPU、Apple Silicon、CPU-only 机器或浏览器 WebGPU 环境中测试不同量化模型的推理性能。
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+- **技术看点**：项目核心是低依赖 C/C++ 推理栈，配合 ggml 张量计算库和 GGUF 模型格式，支持 1.5-bit 到 8-bit 等多种整数量化。硬件后端覆盖面很广，包括 ARM NEON、Accelerate、Metal、AVX/AVX512/AMX、CUDA、HIP、Vulkan、SYCL、MUSA、RISC-V，以及正在活跃推进的 WebGPU。
 
-- **它是什么**：🎓 Um caminho para a educação autodidata em Ciência da Computação!
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+- **近期动向与发展方向**：最近 20 条提交显示项目仍处于高频维护状态，单日内有大量来自不同贡献者的合并。近期重点集中在 WebGPU 后端性能和算子完善、CUDA/Vulkan/HIP/Metal/SYCL 等后端修复与适配、Gemma 4 助手支持、视频输入和多模态能力、Docker 镜像完善，以及服务端和 CLI 的细节修复。整体看，项目不只是修 bug，而是在继续扩大模型类型、输入模态和硬件覆盖范围。
 
-- **GitHub**：[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)
+- **同类对比**：README 没有明确列出直接竞品。相较于常见 Python 推理框架，llama.cpp 的差异主要在于低依赖 C/C++ 实现、本地部署友好、量化格式成熟，以及对消费级和异构硬件的广泛适配。
 
+- **注意事项**：项目非常成熟且社区活跃，已有 11.5 万以上 Star、1700 多名贡献者，但同时 open issues 超过 1700，说明使用场景复杂、边界问题不少。README 明确列出 `libllama` API 和 `llama-server` REST API 的近期变更日志，集成到生产系统前需要关注 API 变更风险。文档和生态材料较丰富，但硬件后端、量化格式、模型转换和服务部署涉及较多概念，新手上手可能需要先理解 GGUF、模型下载、量化和构建选项。
 
----
+- **GitHub**：[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
-### ✨ ravindu644/Droidspaces-OSS (3182★)
+#### 开发者 / 组织速览
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)
-
-
----
-
-### ✨ BitterSecurity/Decepticon (7315★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Autonomous Hacking Agent for Red Team
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-
----
-
-### ✨ Infisical/infisical (31487★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[Infisical/infisical](https://github.com/Infisical/infisical)
-
+**技术影响力**：ggml 是边缘端 AI 推理生态的核心开源组织，凭借 llama.cpp、whisper.cpp 等高星项目在本地大模型社区具有极高影响力。
+**技术栈偏好**：技术栈明显偏向 C/C++ 高性能底层实现，并辅以 Vim Script、TypeScript 构建开发者工具与编辑器集成。
+**核心领域**：主要聚焦本地化、轻量化、跨平台的 AI 模型推理，尤其是大语言模型与语音模型在边缘设备上的运行。
 
 ---
 
@@ -223,6 +227,68 @@
 
 ---
 
+### ✨ thesysdev/openui (17915★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：The Open Standard for Generative UI
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[thesysdev/openui](https://github.com/thesysdev/openui)
+
+
+---
+
+### ✨ Alishahryar1/free-claude-code (47739★)
+
+> **一句话**：它把 Claude Code、Codex、OpenCode 等一堆编程代理统一接到同一套本地代理和管理界面里，让你在终端、桌面、IDE 甚至手机上，直接切换可用模型和提供商继续写代码。
+
+- **它是什么**：这是一个用 Python 写的开源项目，核心目标是把多个大模型提供商和多个 coding agent 统一到 Free Claude Code（FCC）这层中间件里。它提供安装器、桌面/服务端启动器和 Admin UI，用户可以在里面配置 API key、选择模型、设置回退模型，然后把 Claude Code、Codex、Pi、OpenCode、Cline、Hermes、DeepSeek Harness、Grok Build、Muse Code 等客户端接到同一套后端。
+- **能解决什么痛点**：一是不同工具各自绑定不同模型和账号，切换时要重复配置，FCC 把这些入口收拢到一个地方；二是某个提供商限流、宕机或不可用时，项目会自动尝试下一个配置好的模型，减少中断后的手工重启和反复改配置。
+- **适合谁用**：经常在 Claude Code、Codex、OpenCode 之间切换的全栈开发者；需要同时管理多家模型供应商、又想保留本地终端工作流的工程师；以及希望在 VS Code、JetBrains、桌面端或手机上统一调用 coding agent 的个人开发者和小团队。
+- **怎么上手**：README 给出的最小安装方式是 `curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh`，安装后 Linux 直接运行 `fcc-server`，再按需要启动对应客户端，例如 `fcc-claude` 或 `fcc-codex`。
+- **可以用在哪些场景**：在公司内同时使用多个模型供应商时，集中管理 API key 和模型白名单；当主供应商偶发故障时，自动切到备用模型继续完成一次长对话或代码生成；在终端、桌面和远程协作工具之间共享同一套代理配置，减少重复登录和复制粘贴。
+- **技术看点**：项目不只是“包一层接口”，而是把 provider、客户端、流式响应、回退策略、安装器和 Admin UI 都做成完整链路；从最近提交看，它在持续打磨流式生命周期、提供商执行与 transport 清理，说明核心关注点是稳定性和多供应商路由的一致性。
+- **近期动向与发展方向**：最近 20 条提交非常活跃，重点集中在修复和重构底层执行链路，比如流式恢复、attempt 生命周期、transport cleanup、日志抑制、安装器校验、自动模式请求控制等，同时新增了 Muse Code、DeepSeek 视觉附件转发、Poolside 支持和更多模型/提供商适配。整体看，项目正从“能连很多模型”走向“更稳地接入更多客户端和更复杂的能力”。
+- **同类对比**：README 明确提到它常被拿来和 Claude Code、Codex、OpenCode、Cline 等客户端配合使用，但没有给出正式竞品对照表；就定位看，它更像是多模型路由层和统一管理入口，而不是单一 coding agent 本身。
+- **注意事项**：项目当前 issue 数量较多（344），说明使用面广，但也意味着边界情况和兼容性问题仍在持续修；仓库更新非常频繁，功能迭代快，配置项和启动器行为可能有变化，升级前最好先看安装脚本和最近提交。README 信息很全，但涉及 provider、模型名和支持范围的内容较多，上手时仍需要按 Admin UI 逐项验证。
+
+- **GitHub**：[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：以高关注度开源项目为代表，在 AI 开发者工具社区具备较强影响力。
+**技术栈偏好**：主要使用 Python 和 Go，偏好 AI 工具、机器学习及云原生基础设施开发。
+**核心领域**：聚焦 AI 编程工具、机器学习工程与 GPU 运维平台。
+
+---
+
+### ✨ figma/mcp-server-guide (2330★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：A guide on how to use the Figma MCP server
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)
+
+
+---
+
 ### ✨ ChromeDevTools/chrome-devtools-mcp (49940★)
 
 > **一句话**：让 Claude、Cursor、Copilot 等编码代理直接连接并操作真实 Chrome 浏览器，同时调用 DevTools 完成页面调试、性能分析和自动化测试。
@@ -250,24 +316,53 @@
 
 ---
 
-### ✨ TauricResearch/TradingAgents (103806★)
+### ✨ VoltAgent/awesome-design-md (112311★)
 
-> **一句话**：TradingAgents 把一家交易公司的分析、辩论、交易、风控和组合经理流程拆成多个 LLM Agent，让它们围绕股票、加密货币等标的协作生成交易决策。
+> **一句话**：把 Apple、Vercel、Stripe、Nintendo 等品牌网站拆解成可直接放进项目的 `DESIGN.md`，让 AI 编程代理按指定品牌的视觉规则生成页面。
 
-- **它是什么**：这是一个用 Python 编写的多智能体金融交易研究框架。它内置基本面分析师、情绪分析师、新闻分析师、技术分析师、看多/看空研究员、Trader、风控团队和 Portfolio Manager，模拟真实交易团队从信息收集、观点辩论到下单审批的流程。README 明确说明它面向研究用途，不构成投资或交易建议。
-- **能解决什么痛点**：一是减少开发者手工拼接财务数据、新闻、社媒情绪、技术指标和宏观数据后再喂给 LLM 的流程成本；二是帮助做交易研究的人处理回测中常见的 look-ahead bias、历史数据时间点一致性和决策日志可追踪问题。
-- **适合谁用**：适合做 LLM Agent、量化研究、金融 NLP 或交易策略原型的 Python 开发者；也适合需要评估不同大模型在金融分析任务中表现的研究团队。
-- **怎么上手**：`git clone https://github.com/TauricResearch/TradingAgents.git && cd TradingAgents && pip install . && tradingagents`
-- **可以用在哪些场景**：可用于搭建股票或加密货币的多 Agent 交易研究原型；用于比较 GPT、Claude、Gemini、Qwen、GLM、Ollama 等不同模型在同一交易流程中的输出差异；用于教学或论文实验中复现“分析师—研究员—交易员—风控”的决策链路。
-- **技术看点**：项目基于 LangGraph 组织多 Agent 工作流，并支持大量 LLM Provider，包括 OpenAI、Google、Anthropic、xAI、DeepSeek、Qwen、GLM、MiniMax、OpenRouter、Ollama、Azure OpenAI、AWS Bedrock 和 OpenAI-compatible endpoint。近期版本持续强化 point-in-time 数据保护、FRED/Alpha Vantage/Reddit 等数据流稳定性，这对金融回测比单纯堆 Agent 更关键。
-- **近期动向与发展方向**：最近 20 条提交集中在 v0.4.0、v0.4.1、v0.4.2 发布线上，重点不是大规模重构，而是修复交易研究中容易出错的细节：Alpha Vantage 日期裁剪、FRED vintage 时间钉住、Reddit 429/Retry-After、历史基本面避免混入实时 profile、Trader 必须给出绝对价格水平、辩论管理器在不确定时不强行给方向。同时也在更新模型目录，例如加入 Kimi、GPT-5.6、GLM-5.3，说明项目仍在快速跟进模型生态。
-- **同类对比**：README 没有明确点名竞品或对标项目；更准确地说，它不是单一回测框架或单一聊天机器人，而是偏“多角色 LLM 交易决策实验框架”。
-- **注意事项**：项目创建于 2024-12-28，但 Star 已超过 10 万、Fork 接近 2 万，热度很高；同时 open issues 有 365 个，说明真实使用中的边界问题不少。近期提交大量围绕数据正确性、网络请求、历史时间点和 Agent 决策约束做修补，金融场景使用时应先验证数据源、回测逻辑和提示词输出稳定性，不宜直接用于真实资金交易。
+- **它是什么**：这是一个按品牌整理的 `DESIGN.md` 文档集合，目前 README 标注收录 73 份设计分析，覆盖 AI 平台、开发者工具、SaaS、金融、电商、媒体等类别。每份文档以 Markdown 描述配色、字体、布局、组件风格和交互规则，复制到项目根目录后，可作为 Claude、Google Stitch 等 AI 工具生成 UI 时的设计约束。
 
-- **GitHub**：[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
+- **能解决什么痛点**：直接让 AI“做一个像 Vercel 或 Linear 的页面”时，输出往往只模仿表面颜色，字体层级、留白、按钮样式和页面节奏容易失真；这些文档把品牌设计语言整理成可读取的规则，减少反复修改提示词和手工校准视觉细节的成本。团队还可以用统一的 `DESIGN.md` 约束 AI 生成多个页面，避免同一项目出现风格不一致的问题。
+
+- **适合谁用**：使用 Claude Code、Google Stitch 或其他 AI coding agent 快速搭建产品原型的前端开发者。需要复刻成熟品牌视觉风格、搭建营销页、后台界面或开发者文档站的独立开发者和小型产品团队也适合使用。
+
+- **怎么上手**：从集合中选择目标品牌的 `DESIGN.md`，复制到项目根目录，再向 AI 代理提出页面构建需求，例如“基于当前 `DESIGN.md` 生成产品首页”；README 未提供可直接执行的安装命令或完整代码示例。
+
+- **可以用在哪些场景**：
+  - 为 AI SaaS 产品搭建类似 Anthropic、Mistral AI 或 ElevenLabs 的官网和控制台。
+  - 为开发者工具制作接近 Vercel、Cursor、Raycast 或 Warp 风格的文档站和产品界面。
+  - 在支付、电商或内容产品原型中，快速采用 Stripe、Shopify、Airbnb、Spotify 等成熟品牌的视觉规范。
+
+- **技术看点**：项目不依赖代码运行时或特定框架，核心是把设计系统转译成 LLM 易于理解的纯文本 Markdown，因此可以跨 AI 编程工具复用。它将品牌案例按业务类别组织，并在条目描述中提炼颜色、字体、布局和交互特征，定位更接近“面向生成式开发的设计知识库”。
+
+- **近期动向与发展方向**：近期提交主要集中在 README、工具推荐区和内容维护，同时新增了 Nintendo 等品牌设计，说明项目仍在持续扩充品牌覆盖范围和生态推广内容。最近 20 条记录几乎都由 `necatiozmen` 或 `Necati Özmen` 完成，维护活跃度较高，但贡献者数量仅 4 人，当前仍是以少数维护者主导的内容型项目，暂无重大代码重构迹象。
+
+- **同类对比**：README 未明确列出直接竞品。与传统 Figma 导出、JSON 设计令牌或框架组件库相比，它提供的是供 AI 读取的自然语言设计规则，重点不在运行时组件复用，而在生成页面时提供品牌风格约束。
+
+- **注意事项**：项目本身几乎没有安装和运行门槛，但使用效果取决于所选 `DESIGN.md` 的分析质量、AI 代理的上下文理解能力以及目标项目的具体需求，不能保证生成结果与原品牌完全一致。项目创建时间较新，但已获得 11 万级 Stars，同时有 320 个 Open Issues，关注度和问题积压都较高；贡献者较少，后续内容准确性、品牌更新及时性和 Issue 响应速度可能依赖核心维护者。README 还包含 EveryFeed、LaunchKit 等推广内容，使用时应区分设计资料与商业链接。
+
+- **GitHub**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
 #### 开发者 / 组织速览
 
-**技术影响力**：以 TradingAgents 等高关注度开源项目建立了较强的社区影响力，是新兴 AI 交易智能领域的活跃组织。
-**技术栈偏好**：以 Python 为主，偏好结合大语言模型、多智能体协作与量化交易系统进行研发。
-**核心领域**：主要聚焦 AI 驱动的金融交易分析、量化研究与交易决策智能化。
+**技术影响力**：VoltAgent 是增长迅速的 AI Agent 开源组织，凭借多个高星 awesome/skills 资源库和 TypeScript 框架项目在开发者社区具备较强传播力。
+**技术栈偏好**：技术栈以 TypeScript 和 Shell 为主，偏向构建 AI Agent 框架、开发者工具链与可复用自动化能力。
+**核心领域**：核心聚焦于 AI Agent 工程化平台、智能体技能生态和面向开发者的开源 Agent 基础设施。
+
+---
+
+### ✨ ArnasDon/wacrm (3159★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)
