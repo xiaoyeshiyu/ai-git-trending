@@ -28,6 +28,82 @@
 
 ---
 
+### ✨ zed-industries/gpui (5994★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[zed-industries/gpui](https://github.com/zed-industries/gpui)
+
+
+---
+
+### ✨ langbot-app/LangBot (23892★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+
+
+---
+
+### ✨ BaaRai/ARTEX (39176★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+
+
+---
+
+### ✨ PathOfBuildingCommunity/PathOfBuilding-PoE2 (2191★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：No description provided.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
+
+
+---
+
 ### ✨ cloudflare/security-audit-skill (5695★)
 
 > **一句话**：它把编码代理组织成一支分阶段协作的安全审计队伍，从代码侦察、覆盖率驱动的漏洞挖掘，到独立复核和结构化报告，最终产出可机器验证的安全结论。
@@ -64,25 +140,6 @@
 
 ---
 
-### ✨ langbot-app/LangBot (23066★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[langbot-app/LangBot](https://github.com/langbot-app/LangBot)
-
-
----
-
 ### ✨ koala73/worldmonitor (64463★)
 
 > **一句话**：把全球新闻、地缘政治信号、金融市场和基础设施动态放进同一块实时态势屏里看，像在一张地图和一组监控面板上同时盯住世界变化。
@@ -107,11 +164,11 @@
 
 ---
 
-### ✨ KKKKhazix/khazix-skills (23464★)
+### ✨ CopilotKit/OpenBot (15522★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+- **它是什么**：The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -121,84 +178,32 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
+- **GitHub**：[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
 
 
 ---
 
-### ✨ hindsightai/hindsight (70828★)
+### ✨ NousResearch/hermes-agent (242630★)
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+> **一句话**：一个跑在你的 VPS 或云端、越用越“懂你”的自进化 AI Agent——你在外面用 Telegram 发条消息，它在远程机器上干活，还会把做过的事自动沉淀成可复用的技能。
 
-- **它是什么**：Hindsight: Agent Memory That Learns
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+- **它是什么**：Nous Research 出品的开源 AI Agent（Python 实现，MIT 协议），核心卖点是内置“学习闭环”：完成复杂任务后自动创建技能、技能在使用中自我改进、定期自我整理记忆、用 FTS5 全文检索翻自己的历史会话，并通过 Honcho 做跨会话用户建模。它不绑定任何模型厂商（`hermes model` 一键切 OpenRouter/OpenAI/自有端点），同时提供完整终端 TUI 和消息网关，可从 Telegram、Discord、Slack、WhatsApp、Signal 直接对话。
+- **能解决什么痛点**：一是多数 CLI Agent 是“金鱼记忆”，每次会话从零开始、踩过的坑下次还踩——Hermes 把经验持久化为技能和记忆，跨会话可搜索召回；二是 Agent 绑死在笔记本上、关机就断——Hermes 支持 7 种终端后端（local/Docker/SSH/Singularity/Modal/Daytona/Vercel Sandbox），Daytona/Modal 的 serverless 模式闲时休眠按需唤醒，挂个 5 美元的 VPS 也能 7×24 在线等指令。
+- **适合谁用**：想要一个 7×24 在线私人助理的个人开发者——定时日报、夜间备份、周度审计用自然语言配置，跑在便宜 VPS 上从 Telegram 遥控；以及做工具调用模型训练的研究团队——内置批量轨迹生成和轨迹压缩，直接为训练下一代 function-calling 模型产出数据。
+- **怎么上手**：Linux/macOS/WSL2/Termux 一行命令安装：`curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`，装完运行 `hermes` 进入交互界面，`hermes setup` 跑完整配置向导；想省去收集各家 API key，`hermes setup --portal` 一条命令 OAuth 接入 Nous Portal（300+ 模型 + 搜索/图像/TTS/云浏览器工具网关）。Windows 原生支持 PowerShell 一键安装：`iex (irm https://hermes-agent.nousresearch.com/install.ps1)`。
+- **可以用在哪些场景**：在 5 美元 VPS 上挂一个长期在线的 Telegram 机器人助理，用自然语言配置内置 cron 定时任务，到点把报告推送到任意消息平台；一个 gateway 进程同时接入 Telegram/Discord/Slack/WhatsApp/Signal，跨平台会话连续、支持语音备忘录转文字；批量生成工具调用轨迹并压缩，作为训练数据管线使用。
+- **技术看点**：模型无关架构是基本盘，真正有参考价值的是它的上下文压缩（compaction）工程——按 provider 返回的真实 usage 校准 token 计量而非粗略估算；插件系统带 dual-kind 记忆钩子，支持 MCP 协议做连接健康检查，会话检索用 SQLite FTS5 + LLM 摘要，技能格式兼容 agentskills.io 开放标准。
+- **近期动向与发展方向**：提交非常活跃（最近 20 条横跨 2026 年 8 月中旬至 9 月初），核心维护者 Teknium 高频产出。近期开发重点明显压在上下文压缩的 token 计量精度上：每个 compaction 门控优先读取 provider 真实 usage、加密内容按 0 成本估算、usage 锚点跨数据库重载和进程重启持久化，还配了 token 记账回放测试 harness；其次是可观测性（API 调用日志携带 cache write 数、response id、上游来源）和 CI 质量门禁（PR 自动 diff 公共接口、检测被删除的公开方法）。外部贡献者也有实质修复（如 strict provider 的 tool-result 消息兼容），3334 名贡献者规模下社区参与度相当高。
+- **同类对比**：README 未直接点名竞品，但提供了 `hermes claw migrate` 命令支持从 OpenClaw 一键迁移，说明它承接了 OpenClaw 的用户群；与一般 CLI Agent 的核心差异在于自带学习闭环（技能自动创建与自我改进）和多平台消息网关，且模型接入完全不锁定厂商。
+- **注意事项**：项目 2025 年 7 月才创建，迭代极快且重构频繁（近期提交多次出现 refactor/drop），跟进 main 分支需有应对破坏性变更的准备；Open Issues 超 4 万，以这个体量看积压不小，遇到问题建议先搜 Issue；Windows 原生支持较新，README 自己也承认在收 bug 阶段；安装脚本捆绑的 uv（Rust 写的 Python 包管理器）常被杀软误报为恶意软件，README 提供了 GitHub attestation 验证方法，安全敏感用户对 `curl | bash` 安装方式也需自行评估。文档站点完整（Quickstart/CLI/网关/Termux 指南），README 另有中文、西班牙语、乌尔多语版本，上手资料充足。
 
-- **GitHub**：[hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+- **GitHub**：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
+#### 开发者 / 组织速览
 
----
-
-### ✨ forcedotcom/sf-skills (1515★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)
-
-
----
-
-### ✨ MiniMax-AI/minimax-code (3339★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
-
-
----
-
-### ✨ MervinPraison/PraisonAI (10048★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)
-
+**技术影响力**：聚焦前沿开源 AI 的高影响力组织，凭借 Hermes 等热门项目在开发者社区拥有较强关注度。
+**技术栈偏好**：以 Python 为主，辅以 TypeScript 和 Jupyter Notebook，侧重 LLM 智能体、函数调用与自演化系统开发。
+**核心领域**：主要聚焦大语言模型应用、自治智能体及 AI 开源基础设施。
 
 ---
 
@@ -239,7 +244,7 @@
 
 ---
 
-### ✨ weave-os/router (6032★)
+### ✨ weave-os/router (6290★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -258,11 +263,11 @@
 
 ---
 
-### ✨ PathOfBuildingCommunity/PathOfBuilding-PoE2 (2099★)
+### ✨ twobirdsfly/Hentai-Park (9790★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：No description provided.
+- **它是什么**：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -272,61 +277,4 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
-
-
----
-
-### ✨ XiaomingX/ai-money-maker-handbook (12138★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)
-
-
----
-
-### ✨ zed-industries/gpui (5416★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-
----
-
-### ✨ xtool-org/xtool (17493★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[xtool-org/xtool](https://github.com/xtool-org/xtool)
+- **GitHub**：[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
