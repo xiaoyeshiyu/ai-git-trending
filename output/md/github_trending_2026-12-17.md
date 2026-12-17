@@ -78,7 +78,7 @@
 
 ---
 
-### ✨ google-gemini/gemini-skills (5746★)
+### ✨ google-gemini/gemini-skills (5874★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -97,7 +97,7 @@
 
 ---
 
-### ✨ danieldaeschle/rusty-teams (2937★)
+### ✨ danieldaeschle/rusty-teams (3016★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -116,7 +116,7 @@
 
 ---
 
-### ✨ gofiber/fiber (40876★)
+### ✨ gofiber/fiber (40931★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -186,11 +186,11 @@
 
 ---
 
-### ✨ Zaneris/passenger (2076★)
+### ✨ Zaneris/passenger (2133★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+- **它是什么**：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -205,7 +205,7 @@
 
 ---
 
-### ✨ BitterSecurity/Decepticon (18730★)
+### ✨ BitterSecurity/Decepticon (19014★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
