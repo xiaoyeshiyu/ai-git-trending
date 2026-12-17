@@ -25,84 +25,6 @@
 
 ---
 
-### ✨ danieldaeschle/rusty-teams (2704★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：A fast, native Microsoft Teams chat client.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
-
-
----
-
-### ✨ heygen-com/hyperframes (54482★)
-
-> **一句话**：把 HTML、CSS、媒体素材和可控动画编排成可重复渲染的 MP4 视频，并让 AI 编程代理直接参与创作流程。
-
-- **它是什么**：HyperFrames 是一个基于 TypeScript 的开源视频生成框架，开发者用熟悉的 HTML 和 CSS 描述画面，再加入媒体资源与可 seek 的动画，最终渲染出确定性的 MP4。它既能通过 CLI 在本地使用，也提供面向 Claude Code、Codex、Cursor、Gemini CLI 等代理的 skills 和插件，还可作为在线编辑器或托管创作流程的渲染核心。
-
-- **能解决什么痛点**：传统视频制作往往需要在时间线编辑器、代码、素材管理和渲染工具之间反复切换，难以纳入自动化流程；HyperFrames 将画面结构、样式、动画时序和渲染统一到 HTML 工程中。对于 AI 代理生成视频而言，普通网页动画还可能无法稳定 seek 或重复渲染，项目通过时间属性、轨道、媒体播放和确定性规则约束这一过程。
-
-- **适合谁用**：需要用代码批量生成产品介绍、数据可视化、宣传片或社交媒体短视频的前端开发者和创意工程师。也适合希望让 Claude Code、Codex、Cursor 等 AI 编程代理直接生成并迭代视频、演示文稿或动效内容的团队。
-
-- **怎么上手**：使用 Claude Code 可直接安装插件：`claude plugin marketplace add heygen-com/hyperframes && claude plugin install hyperframes@hyperframes`；其他支持 skills 的代理可运行 `npx skills add heygen-com/hyperframes`，然后使用 `/hyperframes` 发出视频创作需求。
-
-- **可以用在哪些场景**：
-  - 根据产品官网自动生成 30 至 90 秒的产品发布视频或网站导览视频。
-  - 将 GitHub Pull Request 转换成包含功能变化、修复内容和重构说明的视频。
-  - 用数据图表、字幕、动效标题和背景音乐制作社交媒体短片、演示文稿或内部汇报视频。
-
-- **技术看点**：项目选择 HTML/CSS 作为视频构图入口，并通过 `data-*` 时间属性、`clip`、tracks、子组合和变量描述视频时间结构；同时支持 GSAP、Lottie、Three.js、Anime.js、CSS、WAAPI、TypeGPU 等动画运行时。它重点强调可 seek、可重复渲染和框架接管媒体播放，这些设计适合自动化视频生成和代理驱动创作。
-
-- **近期动向与发展方向**：最近 20 条提交全部集中在 2026-09-30，且连续发布 `v0.8.94` 至 `v0.8.97`，显示项目处于高频迭代阶段。开发重点明显偏向 Studio 时间线和交互稳定性，包括复制片段、重复 section、撤销操作、拖拽裁剪、选择工具、只读时间线、字体样式保存、音量预览和空白轨道投放等；同时持续修复核心渲染与编辑器行为，暂未看到大型架构重构迹象。当前有 74 位贡献者、194 个 Open Issues，社区和维护活动都较活跃。
-
-- **同类对比**：README 未明确列出竞品。项目提供了 `/remotion-to-hyperframes`，说明它具备从 Remotion React 组合迁移到 HyperFrames HTML 的路径，但 README 未进一步给出两者的完整功能或性能对比。
-
-- **注意事项**：项目要求 Node.js `>=22`，并需要理解 HTML/CSS、动画时序和视频渲染概念；AI 代理 skills 虽然降低了创作入口门槛，但复杂作品仍需要人工检查时间轴、媒体资源和渲染结果。项目创建于 2026-03-10，至 2026-09-30 已获得 54482 Stars，但仍有 194 个 Open Issues，Studio 近期提交也以行为修复为主，因此不宜仅凭 Star 数量判断所有功能都已成熟稳定。skills 目前有 21 个，默认推荐按需安装，完整插件或全量 skills 可能增加维护和版本同步成本。
-
-- **GitHub**：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：凭借高星级 Hyperframes 仓库，在前端开发与 AI 创意技术社区具备较强关注度。
-**技术栈偏好**：以 TypeScript 为核心，结合 HTML 与 Shell，偏向现代 Web 应用、交互体验和自动化工具开发。
-**核心领域**：主要聚焦生成式 AI 视频、数字人及实时 Avatar 应用生态。
-
----
-
-### ✨ shanraisshan/claude-code-best-practice (59019★)
-
-> **一句话**：把 Claude Code 的 Subagents、Commands、Skills、Hooks、MCP、Settings 等能力整理成可查、可落地的实践手册，并附带对应实现位置。
-
-- **它是什么**：这是一个围绕 Claude Code 使用方式的最佳实践资料库，核心内容是把官方能力拆成概念说明、实现示例和相关链接。README 中按 Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Settings、Memory 等模块组织，并标注对应文件位置，例如 `.claude/agents/.md`、`.claude/commands/.md`、`.claude/skills//SKILL.md`。它更像一份持续更新的 Claude Code 工程化索引，而不是传统意义上的软件库。
-- **能解决什么痛点**：Claude Code 功能更新快，开发者很容易不知道 Subagents、Skills、Hooks、MCP、Auto Mode、Agent Teams 等能力分别该放在哪里、怎么组合使用；这个仓库把入口、文档和实现样例集中在一起。另一个痛点是团队想从“随手让 AI 写代码”过渡到可维护的 agentic engineering，但缺少一套可参考的目录结构和配置实践。
-- **适合谁用**：适合正在深度使用 Claude Code 的全栈开发者、AI 编程工作流维护者，以及想在团队内规范 Subagents、Slash Commands、Skills、MCP 配置的工程负责人。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：搭建团队 Claude Code 项目模板时，参考 `.claude/agents`、`.claude/commands`、`.claude/settings.json` 的组织方式；为现有代码库补充 Slash Commands、Skills、Memory 规则时，用它核对官方能力和落地文件位置；跟踪 Claude Code 新功能时，通过 README 的 Hot 区域快速了解 Ultrareview、Auto Mode、Agent SDK、Scheduled Tasks 等入口。
-- **技术看点**：项目的价值不在复杂代码实现，而在信息架构：把 Claude Code 的概念、官方文档、最佳实践和本仓库实现路径放在同一张表里，降低查找成本。近期还有自动化“Last Updated badge”、changelog 和 drift check，说明作者在维护内容同步状态。
-- **近期动向与发展方向**：最近 20 条提交集中在 README 赞助区改版、合作方 SVG 资产、更新时间徽章、changelog 追加和 subagents/commands/skills 的 no-drift 检查，说明项目当前重点是文档维护、展示优化和内容同步校验。也有一次 `settings` 修复，移除了不支持的 `mcp__*` wildcard，表明作者会跟进 Claude Code 配置兼容性变化。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：这是 2025-10-31 创建、更新非常频繁的资料型仓库，Stars 很高但贡献者只有 5 人，维护主要依赖少数作者和自动化提交。Open Issues 为 12，问题积压不算高；但 Claude Code 本身变化快，README 中不少 Hot 功能带有 beta 标记，实际落地前仍需要核对官方文档和当前 CLI 版本。
-
-- **GitHub**：[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：Shayan Rais 是具备较高社区影响力的开发者，其 AI 编程实践类仓库获得大量关注，尤其在 Claude Code 最佳实践方向形成显著传播力。
-**技术栈偏好**：其技术栈以 HTML、Java、Python 为主，兼具前端内容呈现、Android/Java 工程经验与 AI/CLI 工具实践能力。
-**核心领域**：主要聚焦于 AI 编程工作流、开发者效率工具、代码重构与软件架构实践。
-
----
-
 ### ✨ mattpocock/skills (269436★)
 
 > **一句话**：把需求澄清、规格拆解、测试驱动开发和代码审查等工程习惯，整理成可安装到 AI 编程代理中的一组技能。
@@ -132,92 +54,35 @@
 
 ---
 
-### ✨ BitterSecurity/Decepticon (18204★)
+### ✨ shanraisshan/claude-code-best-practice (59019★)
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+> **一句话**：把 Claude Code 的 Subagents、Commands、Skills、Hooks、MCP、Settings 等能力整理成可查、可落地的实践手册，并附带对应实现位置。
 
-- **它是什么**：Autonomous Hacking Agent for Red Team
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
+- **它是什么**：这是一个围绕 Claude Code 使用方式的最佳实践资料库，核心内容是把官方能力拆成概念说明、实现示例和相关链接。README 中按 Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Settings、Memory 等模块组织，并标注对应文件位置，例如 `.claude/agents/.md`、`.claude/commands/.md`、`.claude/skills//SKILL.md`。它更像一份持续更新的 Claude Code 工程化索引，而不是传统意义上的软件库。
+- **能解决什么痛点**：Claude Code 功能更新快，开发者很容易不知道 Subagents、Skills、Hooks、MCP、Auto Mode、Agent Teams 等能力分别该放在哪里、怎么组合使用；这个仓库把入口、文档和实现样例集中在一起。另一个痛点是团队想从“随手让 AI 写代码”过渡到可维护的 agentic engineering，但缺少一套可参考的目录结构和配置实践。
+- **适合谁用**：适合正在深度使用 Claude Code 的全栈开发者、AI 编程工作流维护者，以及想在团队内规范 Subagents、Slash Commands、Skills、MCP 配置的工程负责人。
 - **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
+- **可以用在哪些场景**：搭建团队 Claude Code 项目模板时，参考 `.claude/agents`、`.claude/commands`、`.claude/settings.json` 的组织方式；为现有代码库补充 Slash Commands、Skills、Memory 规则时，用它核对官方能力和落地文件位置；跟踪 Claude Code 新功能时，通过 README 的 Hot 区域快速了解 Ultrareview、Auto Mode、Agent SDK、Scheduled Tasks 等入口。
+- **技术看点**：项目的价值不在复杂代码实现，而在信息架构：把 Claude Code 的概念、官方文档、最佳实践和本仓库实现路径放在同一张表里，降低查找成本。近期还有自动化“Last Updated badge”、changelog 和 drift check，说明作者在维护内容同步状态。
+- **近期动向与发展方向**：最近 20 条提交集中在 README 赞助区改版、合作方 SVG 资产、更新时间徽章、changelog 追加和 subagents/commands/skills 的 no-drift 检查，说明项目当前重点是文档维护、展示优化和内容同步校验。也有一次 `settings` 修复，移除了不支持的 `mcp__*` wildcard，表明作者会跟进 Claude Code 配置兼容性变化。
 - **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+- **注意事项**：这是 2025-10-31 创建、更新非常频繁的资料型仓库，Stars 很高但贡献者只有 5 人，维护主要依赖少数作者和自动化提交。Open Issues 为 12，问题积压不算高；但 Claude Code 本身变化快，README 中不少 Hot 功能带有 beta 标记，实际落地前仍需要核对官方文档和当前 CLI 版本。
 
-- **GitHub**：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-
----
-
-### ✨ Zaneris/passenger (1949★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[Zaneris/passenger](https://github.com/Zaneris/passenger)
-
-
----
-
-### ✨ horizon-rust/horizon (14928★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Minecraft 26.3 rewritten in Rust.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[horizon-rust/horizon](https://github.com/horizon-rust/horizon)
-
-
----
-
-### ✨ jamwithai/production-agentic-rag-course (6419★)
-
-> **一句话**：它把“从零搭一套能抓 arXiv 论文、做检索、接入本地大模型并最终升级到 Agentic RAG”的全过程拆成 7 周实战，让你一步步做出可运行的研究助手系统。
-
-- **它是什么**：这是一个偏课程化、实战导向的 Python 项目，围绕 “arXiv Paper Curator” 这个案例，逐周搭建生产级 RAG 系统。内容不是只讲向量检索，而是先用 Docker、FastAPI、PostgreSQL、OpenSearch、Airflow 打好基础，再加入 BM25、混合检索、流式问答、Langfuse 监控、Redis 缓存，以及最新的 LangGraph Agentic RAG 和 Telegram Bot。
-- **能解决什么痛点**：一是很多 RAG 教程只演示“向量库 + 聊天框”，但一到真实环境就缺少数据采集、搜索基础设施、监控和缓存，这个项目把这些环节都串起来了。二是团队想做论文问答、知识库问答时，常卡在“如何把抓取、解析、检索、生成、观测”整成一条完整链路，这个仓库给了较完整的工程落地参考。
-- **适合谁用**：想系统学习生产级 RAG 的 Python/AI 工程师；需要搭建内部知识问答、论文助手、检索增强聊天系统的后端开发者或技术团队。
-- **怎么上手**：`uv sync && docker compose up --build -d`
-- **可以用在哪些场景**：为研究团队搭建一个自动抓取 arXiv 论文并支持问答的学术助手；给企业内部知识库做带关键词检索和语义检索的混合 RAG 系统；把问答能力接到 Telegram 上，做移动端可访问的技术助手或客服原型。
-- **技术看点**：路线设计很明确：先做 BM25 关键词检索，再叠加向量与混合检索，这比很多“纯向量优先”的示例更接近真实生产实践。技术栈也比较完整，覆盖 FastAPI、OpenSearch、Airflow、Ollama、Langfuse、Redis、LangGraph，既有核心功能，也包含可观测性和性能优化。
-- **近期动向与发展方向**：最近提交以修复和文档完善为主，2026 年 3-4 月连续修了 Week 1 新克隆环境无法运行的问题、健康检查地址错误，以及无意义 async 实现，说明维护重点在提升入门体验和稳定性。功能层面上，2025 年 11 月补齐了 Week 7 的 Agentic RAG + Telegram Bot，2025 年 9 月加入了 Langfuse 集成、Redis 缓存和基础测试，整体演进方向很清晰：从“能跑的 RAG 教程”继续往“更像生产系统的可观测、可缓存、可代理决策的 RAG”推进。社区贡献也有一定活跃度，最近修复中能看到外部贡献者参与。
-- **同类对比**：README 没有直接点名竞品，但它和常见的“单文件 RAG demo”差异很明显：更强调搜索基础设施、数据流水线、监控与 Agentic 工作流，而不是只展示一个聊天问答页面。
-- **注意事项**：上手门槛不低，需要 Docker、Python 3.12+、UV，并且 README 明确要求 8GB 以上内存和 20GB 以上磁盘空间，还涉及 OpenSearch、Airflow、Ollama 等多服务协同。项目创建时间较新，但更新持续到 2026-06-03，18 个 open issues 不算多，说明仍在快速迭代期；同时近期多次修复初始化和 README 问题，也意味着不同周版本、文档步骤和环境细节可能还会继续调整，初次使用更适合按周 release 或 README 指引逐步跟进。
-
-- **GitHub**：[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)
+- **GitHub**：[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
 #### 开发者 / 组织速览
 
-**技术影响力**：作为 2024 年新近活跃的 AI 教育型开发者，凭借高热度的 Agentic RAG 实战课程在数据科学与 LLM 学习社区中快速建立了明显影响力。
-**技术栈偏好**：以 Python 和 Jupyter Notebook 为核心，明显偏向 RAG、LLM 应用开发、机器学习实践与 MLOps 教学型项目。
-**核心领域**：主要聚焦于数据科学、机器学习、LLM/Agentic RAG 以及面向实战落地的 AI 工程化内容。
+**技术影响力**：Shayan Rais 是具备较高社区影响力的开发者，其 AI 编程实践类仓库获得大量关注，尤其在 Claude Code 最佳实践方向形成显著传播力。
+**技术栈偏好**：其技术栈以 HTML、Java、Python 为主，兼具前端内容呈现、Android/Java 工程经验与 AI/CLI 工具实践能力。
+**核心领域**：主要聚焦于 AI 编程工作流、开发者效率工具、代码重构与软件架构实践。
 
 ---
 
-### ✨ vllm-project/vllm-ascend (3401★)
+### ✨ google-gemini/gemini-skills (5746★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Community maintained hardware plugin for vLLM on Huawei Ascend
+- **它是什么**：Skills for the Gemini API, SDK and model/agent interactions
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -227,8 +92,73 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)
+- **GitHub**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
+
+---
+
+### ✨ danieldaeschle/rusty-teams (2937★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：A fast, native Microsoft Teams chat client.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+
+
+---
+
+### ✨ gofiber/fiber (40876★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：⚡️ Express inspired web framework written in Go
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[gofiber/fiber](https://github.com/gofiber/fiber)
+
+
+---
+
+### ✨ commaai/openpilot (61717★)
+
+> **一句话**：它把支持车型的原车辅助驾驶系统，升级成一套可持续迭代的软件驾驶辅助平台，让车主用开源软件直接获得更强的车道居中、跟车和驾驶控制能力。
+
+- **它是什么**：`openpilot` 是 comma.ai 做的车载操作系统，核心目标不是做通用应用，而是接管并增强车辆的驾驶辅助链路。它已支持 300+ 车型，围绕传感器数据、车辆控制、路线回放和安全测试构建整套软件栈，README 里还明确强调它在研究用途下运行，并且有严格的安全与测试机制。
+- **能解决什么痛点**：一是原厂辅助驾驶功能往往车型受限、迭代慢，用户很难持续获得更好的车道保持和跟车体验；二是做车辆辅助驾驶相关开发时，常常缺少一套可复现、可回放、可测试的完整平台，openpilot 提供了从开发、测试到部署的闭环。
+- **适合谁用**：适合做智能汽车、机器人控制、ADAS 相关开发的工程师；也适合已经拥有支持车型和 comma four 硬件、希望体验更强辅助驾驶能力的车主。
+- **怎么上手**：README 给出的快速安装命令是 `bash <(curl -fsSL openpilot.comma.ai)`。
+- **可以用在哪些场景**：
+  - 在支持车型上替换或增强原车辅助驾驶功能，获得更稳定的车道居中和跟车体验。
+  - 作为研究平台，进行驾驶行为、传感器融合、控制策略和回放测试。
+  - 作为车载软件工程样板，学习如何组织一套带有安全约束、持续测试和硬件在环验证的系统。
+- **技术看点**：项目强调安全模型和测试体系，README 中提到有软件在环测试、panda 侧的安全测试，以及硬件在环 Jenkins 流水线。近期提交里还能看到从依赖、目录结构到 WebRTC、网络和参数模型的连续重构，说明它不仅在加功能，也在持续整理工程结构。
+- **近期动向与发展方向**：最近 20 条提交里，明显有一轮较大的仓库结构调整，比如把根目录内容迁移到嵌套的 `openpilot/`、调整路径前缀、移动 `cereal/`、统一 `car.capnp` 等，说明项目在做代码组织和构建体系重整。同时也在处理具体功能和稳定性问题，比如简化变道逻辑、替换 WebRTC 的 HTTP 服务器、补充传感器测试上限、修复蜂窝 DNS 兜底和移除部分旧依赖，整体呈现出“重构 + 稳定性修补 + 持续演进”的活跃状态。
+- **同类对比**：README 没有明确对标某个竞品，暂未提供。
+- **注意事项**：项目成熟度很高，2016 年创建、近 6.2 万星、贡献者超过 700，但它不是普通 Python 库，而是强硬件绑定的车载系统，实际使用需要支持车型、comma four 和车载线束。README 明确写了这是研究用途软件，且涉及数据上传、隐私协议和安全责任，升级前要特别注意车辆兼容性、地区法规和测试风险。
+
+- **GitHub**：[commaai/openpilot](https://github.com/commaai/openpilot)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：comma.ai 是自动驾驶开源生态中的高影响力组织，凭借 `openpilot` 等项目在技术社区具备很强的可见度和影响力。
+**技术栈偏好**：其技术栈以 `Python` 为主、`C` 为辅，偏向算法、系统控制与车载底层接口协同开发。
+**核心领域**：主要聚焦自动驾驶与智能驾驶系统，尤其是量产车辅助驾驶和相关硬件/软件整合。
 
 ---
 
@@ -256,11 +186,11 @@
 
 ---
 
-### ✨ gofiber/fiber (40754★)
+### ✨ Zaneris/passenger (2076★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：⚡️ Express inspired web framework written in Go
+- **它是什么**：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -270,4 +200,48 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[gofiber/fiber](https://github.com/gofiber/fiber)
+- **GitHub**：[Zaneris/passenger](https://github.com/Zaneris/passenger)
+
+
+---
+
+### ✨ BitterSecurity/Decepticon (18730★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Autonomous Hacking Agent for Red Team
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+
+---
+
+### ✨ obra/superpowers (290463★)
+
+> **一句话**：它让编码代理先和开发者敲定需求与设计，再按计划、测试和代码审查流程逐步实现软件。
+
+- **它是什么**：Superpowers 是一套面向编码代理的开发方法与可组合技能库，会在开发流程的不同阶段触发相应技能。从需求梳理、设计确认和任务拆分，到测试驱动开发、子代理协作、代码审查与分支收尾，都有明确的流程约束。
+- **能解决什么痛点**：代理容易在需求还没讲清楚时就开始写代码，或偏离计划、跳过测试；Superpowers 用设计确认、细化任务和 RED-GREEN-REFACTOR 流程减少这类问题。任务执行中出现重复劳动或修复循环难以推进时，也提供了诊断与分轮复审流程。
+- **适合谁用**：使用 Claude Code、Codex、Cursor、OpenCode 等编码代理进行日常开发的个人开发者与团队；需要让多个代理按任务分工、同时保持计划和审查流程一致的工程团队。
+- **怎么上手**：以 Claude Code 为例，运行 `/plugin install superpowers@claude-plugins-official`；其他编码代理有各自的安装方式，需按 README 分别配置。
+- **可以用在哪些场景**：从模糊需求出发开发一个新功能，先形成并确认设计再拆解实现任务；让子代理按计划并行完成多个工程任务，同时逐项审查；在代理行为异常、重复修改或忽略计划时，分析会话记录并定位问题。
+- **技术看点**：核心设计是把开发方法拆成可组合技能，并通过启动指令让代理按任务自动检查并触发相关流程。它覆盖多个编码代理平台，但安装与钩子机制依赖各平台自身能力，需要分别适配。
+- **近期动向与发展方向**：提交记录显示项目持续发布版本并扩展平台支持，近期覆盖 Devin CLI、Hermes Agent、OpenCode 2.0 和 Muse。开发重点还包括 SDD（规范驱动开发）的计划级工作区、可恢复修复循环，以及 Windows 钩子兼容和跨平台脚本修复；近 20 条记录以 Jesse Vincent 的工作为主，也有少量社区贡献。
+- **同类对比**：README 未明确列出竞品或直接对标项目；其定位区别于单一代码生成插件，重点是把需求设计、实施、测试和审查组织成完整工作流。
+- **注意事项**：需要接受较强的流程约束，特别是需求澄清、设计确认和测试步骤；习惯直接让代理改代码的用户可能觉得流程较重。项目支持多种代理平台，但各平台的安装和钩子行为并不完全相同。项目于 2025-10-09 创建，最近更新日期为 2026-09-23；398 个开放 Issue 说明维护者仍需处理不少反馈，但仅凭数量无法判断问题严重程度。
+
+- **GitHub**：[obra/superpowers](https://github.com/obra/superpowers)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：拥有较高社区影响力，代表作在 GitHub 获得大规模关注，具备开源生态号召力
+**技术栈偏好**：偏好 Shell、JavaScript 与 TypeScript，侧重自动化脚本、开发工具和可扩展技能生态
+**核心领域**：主要聚焦 AI 辅助软件开发、开发者生产力工具与内容处理自动化
