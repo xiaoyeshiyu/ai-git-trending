@@ -30,7 +30,7 @@
 
 ---
 
-### ✨ Leonxlnx/cinetic (3485★)
+### ✨ Leonxlnx/cinetic (3836★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -73,7 +73,7 @@
 
 ---
 
-### ✨ php/php-src (41951★)
+### ✨ php/php-src (41971★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -92,7 +92,7 @@
 
 ---
 
-### ✨ google-gemini/gemini-skills (6396★)
+### ✨ google-gemini/gemini-skills (6519★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -186,7 +186,7 @@
 
 ---
 
-### ✨ unitycatalog/unitycatalog (3835★)
+### ✨ unitycatalog/unitycatalog (3919★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -205,7 +205,7 @@
 
 ---
 
-### ✨ fastrepl/anarlog (10324★)
+### ✨ fastrepl/anarlog (10473★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -248,7 +248,7 @@
 
 ---
 
-### ✨ vllm-project/vllm-ascend (3474★)
+### ✨ vllm-project/vllm-ascend (3499★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -267,7 +267,7 @@
 
 ---
 
-### ✨ NVIDIA/physicsnemo (3703★)
+### ✨ NVIDIA/physicsnemo (3781★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
