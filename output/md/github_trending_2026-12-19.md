@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ google/GNM (2440★)
+### ✨ google/GNM (2754★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ Leonxlnx/cinetic (4735★)
+### ✨ Leonxlnx/cinetic (5077★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -39,7 +39,7 @@
 
 ---
 
-### ✨ sickn33/agentic-awesome-skills (51870★)
+### ✨ sickn33/agentic-awesome-skills (52048★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -58,7 +58,7 @@
 
 ---
 
-### ✨ HiveForensics-AI/knolo-core (311★)
+### ✨ HiveForensics-AI/knolo-core (395★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -133,7 +133,7 @@
 
 ---
 
-### ✨ fastrepl/anarlog (10861★)
+### ✨ fastrepl/anarlog (10994★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -152,7 +152,7 @@
 
 ---
 
-### ✨ NVIDIA/physicsnemo (3977★)
+### ✨ NVIDIA/physicsnemo (4069★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -231,7 +231,7 @@
 
 ---
 
-### ✨ 0x4m4/hexstrike-ai (15465★)
+### ✨ 0x4m4/hexstrike-ai (15632★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -250,7 +250,7 @@
 
 ---
 
-### ✨ seemoo-lab/openhaystack (14771★)
+### ✨ seemoo-lab/openhaystack (14881★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -293,7 +293,7 @@
 
 ---
 
-### ✨ google-gemini/gemini-skills (6861★)
+### ✨ google-gemini/gemini-skills (6996★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
