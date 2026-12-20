@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ google/GNM (3100★)
+### ✨ google/GNM (3662★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,45 +20,7 @@
 
 ---
 
-### ✨ Leonxlnx/cinetic (5508★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Cinematic launch films and motion design from code, directed by your coding agent.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-
-
----
-
-### ✨ sickn33/agentic-awesome-skills (52237★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-
----
-
-### ✨ HiveForensics-AI/knolo-core (507★)
+### ✨ HiveForensics-AI/knolo-core (631★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -77,67 +39,11 @@
 
 ---
 
-### ✨ mattpocock/skills (269436★)
-
-> **一句话**：把需求澄清、规格拆解、测试驱动开发和代码审查等工程习惯，整理成可安装到 AI 编程代理中的一组技能。
-
-- **它是什么**：这是 Matt Pocock 日常使用的 AI 编程代理技能集，覆盖从需求访谈、领域术语整理，到规格和工单生成、实现、测试与代码审查的开发流程。技能以小而可组合的文件形式提供，可安装为托管插件，也可复制到项目中自行修改，并支持 Claude Code、Codex 等代理。
-- **能解决什么痛点**：需求没对齐时，代理可能按错误理解直接写代码；项目术语不统一时，它又容易输出冗长描述、给代码和文件起不一致的名字。项目还提供 TDD、调试和架构改进流程，针对代理写完代码却缺少有效验证、代码库逐渐变得难以维护的问题。
-- **适合谁用**：日常使用 Claude Code、Codex 等 AI 编程代理的开发者；希望把需求澄清、测试和代码审查流程固定下来，但不想采用一套全包式开发框架的个人或团队。
-- **怎么上手**：用 skills.sh 安装并选择需要的技能，例如：
-
-  安装时记得选上 `setup-matt-pocock-skills`，随后在代理中运行 `/setup-matt-pocock-skills` 完成项目配置。
-- **可以用在哪些场景**：
-  - 开始一个新功能前，用 `/grill-with-docs` 澄清需求、统一项目术语，并整理 `CONTEXT.md` 和 ADR。
-  - 将已有讨论整理成规格或可执行工单，再用 `/implement` 按测试驱动流程实现。
-  - 定期运行 `/improve-codebase-architecture` 寻找可拆分、加深模块边界的候选位置，或用 `/diagnosing-bugs` 按阶段排查问题。
-- **技术看点**：技能分为用户主动调用的流程编排技能和代理可按任务自动调用的技能，二者可以组合，但用户调用技能不会再调用另一个用户调用技能。项目提供托管且只读的 Claude Code 插件安装方式，也支持通过 skills.sh 将普通文件复制进仓库，便于自行修改。
-- **近期动向与发展方向**：近期提交主要在完善 `/pr` 技能的 PR 正文模板，重点包括提升可扫描性、补充执行证据和领域语言指导；同时调整回顾技能，让机械化代码规范问题更多转向确定性检查，并新增回顾相关配置。最近 20 条提交覆盖 2026 年 8—9 月，显示项目仍在持续迭代；贡献者数量为 8，提交记录中以作者本人和自动化代理贡献为主。
-- **同类对比**：README 提到 GSD、BMAD 和 Spec-Kit，认为这类方案倾向于接管完整开发流程；本项目则强调技能体积小、可组合、易修改，开发者可自行决定采用哪些实践。
-- **注意事项**：安装本身只需一条命令，但要先运行配置技能，指定 issue tracker、标签和文档位置；技能是否适用仍需结合团队流程调整。README 和提交记录较具体，但项目当前有 529 个开放 Issue，建议采用前先检查相关技能的状态与讨论。所给元数据标注创建于 2026-02-03、更新于 2026-09-25，配合近期提交显示持续维护；仅凭提交记录无法判断这些改动是否会造成破坏性变更。
-
-- **GitHub**：[mattpocock/skills](https://github.com/mattpocock/skills)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：知名 TypeScript 教育者与开源作者，在 TypeScript 社区拥有广泛影响力。
-**技术栈偏好**：以 TypeScript 为核心，辅以 Shell，聚焦类型系统、开发者工具与 AI 编程工作流。
-**核心领域**：主要聚焦 TypeScript 工程实践、类型安全、开发者体验与 AI 辅助编程。
-
----
-
-### ✨ commaai/openpilot (61717★)
-
-> **一句话**：它把支持车型的原车辅助驾驶系统，升级成一套可持续迭代的软件驾驶辅助平台，让车主用开源软件直接获得更强的车道居中、跟车和驾驶控制能力。
-
-- **它是什么**：`openpilot` 是 comma.ai 做的车载操作系统，核心目标不是做通用应用，而是接管并增强车辆的驾驶辅助链路。它已支持 300+ 车型，围绕传感器数据、车辆控制、路线回放和安全测试构建整套软件栈，README 里还明确强调它在研究用途下运行，并且有严格的安全与测试机制。
-- **能解决什么痛点**：一是原厂辅助驾驶功能往往车型受限、迭代慢，用户很难持续获得更好的车道保持和跟车体验；二是做车辆辅助驾驶相关开发时，常常缺少一套可复现、可回放、可测试的完整平台，openpilot 提供了从开发、测试到部署的闭环。
-- **适合谁用**：适合做智能汽车、机器人控制、ADAS 相关开发的工程师；也适合已经拥有支持车型和 comma four 硬件、希望体验更强辅助驾驶能力的车主。
-- **怎么上手**：README 给出的快速安装命令是 `bash <(curl -fsSL openpilot.comma.ai)`。
-- **可以用在哪些场景**：
-  - 在支持车型上替换或增强原车辅助驾驶功能，获得更稳定的车道居中和跟车体验。
-  - 作为研究平台，进行驾驶行为、传感器融合、控制策略和回放测试。
-  - 作为车载软件工程样板，学习如何组织一套带有安全约束、持续测试和硬件在环验证的系统。
-- **技术看点**：项目强调安全模型和测试体系，README 中提到有软件在环测试、panda 侧的安全测试，以及硬件在环 Jenkins 流水线。近期提交里还能看到从依赖、目录结构到 WebRTC、网络和参数模型的连续重构，说明它不仅在加功能，也在持续整理工程结构。
-- **近期动向与发展方向**：最近 20 条提交里，明显有一轮较大的仓库结构调整，比如把根目录内容迁移到嵌套的 `openpilot/`、调整路径前缀、移动 `cereal/`、统一 `car.capnp` 等，说明项目在做代码组织和构建体系重整。同时也在处理具体功能和稳定性问题，比如简化变道逻辑、替换 WebRTC 的 HTTP 服务器、补充传感器测试上限、修复蜂窝 DNS 兜底和移除部分旧依赖，整体呈现出“重构 + 稳定性修补 + 持续演进”的活跃状态。
-- **同类对比**：README 没有明确对标某个竞品，暂未提供。
-- **注意事项**：项目成熟度很高，2016 年创建、近 6.2 万星、贡献者超过 700，但它不是普通 Python 库，而是强硬件绑定的车载系统，实际使用需要支持车型、comma four 和车载线束。README 明确写了这是研究用途软件，且涉及数据上传、隐私协议和安全责任，升级前要特别注意车辆兼容性、地区法规和测试风险。
-
-- **GitHub**：[commaai/openpilot](https://github.com/commaai/openpilot)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：comma.ai 是自动驾驶开源生态中的高影响力组织，凭借 `openpilot` 等项目在技术社区具备很强的可见度和影响力。
-**技术栈偏好**：其技术栈以 `Python` 为主、`C` 为辅，偏向算法、系统控制与车载底层接口协同开发。
-**核心领域**：主要聚焦自动驾驶与智能驾驶系统，尤其是量产车辅助驾驶和相关硬件/软件整合。
-
----
-
-### ✨ fastrepl/anarlog (11164★)
+### ✨ Leonxlnx/cinetic (6176★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- **它是什么**：Cinematic launch films and motion design from code, directed by your coding agent.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -147,16 +53,16 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+- **GitHub**：[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 
 ---
 
-### ✨ NVIDIA/physicsnemo (4159★)
+### ✨ ag-ui-protocol/ag-ui (23171★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+- **它是什么**：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -166,8 +72,32 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)
+- **GitHub**：[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
 
+
+---
+
+### ✨ 1jehuang/jcode (8762★)
+
+> **一句话**：jcode 是把“多会话、可记忆、可扩展”的编码智能体装进终端和桌面界面的 Rust 实现，重点盯着响应速度、内存占用和长期会话能力。
+
+- **它是什么**：它不是单纯的聊天 CLI，而是一个面向编码代理的运行时框架，README 里把它定义为 “Coding Agent Harness”。它支持多会话工作流、内置记忆系统、侧边栏/图表渲染、远程技能提示和 GitHub issue 处理命令，目标是让 agent 在长对话和复杂任务里持续保持上下文。
+- **能解决什么痛点**：一是多轮编码任务里上下文容易散，靠人工反复贴信息很累；jcode 通过记忆抽取、检索和会话搜索，把相关历史自动带回对话。二是很多同类 agent 工具启动慢、占内存大，README 直接拿 RAM、首帧时间和首输入时间做了对比，明显是冲着“开多个会话也不拖机器”这个痛点去的。
+- **适合谁用**：做日常代码修改、调试和仓库维护的工程师；需要长时间跟 agent 协作、同时开多个任务窗口的开发者；以及想在 Rust/终端/桌面形态里集成自定义编码助手的工具链开发者。
+- **怎么上手**：README 给出的最简安装方式是：`curl -fsSL https://jcode.sh/install | bash`。Windows 11 上则是：`irm https://jcode.sh/install.ps1 | iex`。
+- **可以用在哪些场景**：在一个大型代码库里让 agent 反复追踪同一条问题线索，并自动保留前面讨论过的接口约定；在本地同时跑多个编码会话，分别处理修 bug、写测试、改文档；在 GitHub 仓库维护场景里直接用内置 `/triage` 命令做 issue 分流。
+- **技术看点**：项目用 Rust 写，README 强调了低内存占用、快速首帧和多会话扩展性，说明它把资源效率作为核心设计目标。另一个明显特点是记忆系统不是简单缓存，而是“向量检索 + 图结构 + 侧边 agent 复核”的组合。
+- **近期动向与发展方向**：最近 20 条提交几乎都集中在 2026-07-19，节奏很密，说明项目仍在高频迭代。工作重点明显偏向稳定性和交互细节：Windows 启动管道、自动重绘、流式输出、远程技能、OAuth 回调、渲染锁和测试稳定性都有修补，同时新增了内置 `/triage` 命令，说明方向是继续补强桌面/TUI 体验和仓库维护能力，而不是只做功能堆叠。
+- **同类对比**：README 明确对比了 `Codex CLI`、`Claude Code`、`Cursor Agent`、`GitHub Copilot CLI`、`OpenCode`、`pi` 和 `Antigravity CLI`，核心差异集中在更低的内存占用和更快的启动/输入响应。
+- **注意事项**：项目看起来活跃，但 open issues 有 99 个，说明需求和待修问题都不少，成熟度更像是高速演进中的工具而不是完全收敛的稳定产品。README 内容很长，但结构偏宣传和性能展示，细节说明仍需要靠实际试用；另外它强调多平台支持，但 Windows、桌面渲染、OAuth 和远程技能这些能力都在持续修补，初次上手要预留一定排障时间。
+
+- **GitHub**：[1jehuang/jcode](https://github.com/1jehuang/jcode)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：Jeremy Huang 是一位以 Rust 开源项目获得较高关注的个人开发者，代表作 jcode 和 mermaid-rs-renderer 显示出较强的社区影响力。
+**技术栈偏好**：技术栈明显偏向 Rust，并辅以 JavaScript，倾向构建高性能工具、渲染组件与开发者效率相关应用。
+**核心领域**：主要聚焦于开发者工具、终端/代码智能辅助、图表渲染及浏览器自动化桥接等工程效率方向。
 
 ---
 
@@ -231,11 +161,11 @@
 
 ---
 
-### ✨ 0x4m4/hexstrike-ai (15824★)
+### ✨ sickn33/agentic-awesome-skills (52495★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+- **它是什么**：3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -245,16 +175,16 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)
+- **GitHub**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
 
 ---
 
-### ✨ seemoo-lab/openhaystack (15008★)
+### ✨ google-research/harness2 (30611★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+- **它是什么**：No description provided.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -264,7 +194,61 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)
+- **GitHub**：[google-research/harness2](https://github.com/google-research/harness2)
+
+
+---
+
+### ✨ SnailSploit/Claude-Red (3347★)
+
+> **一句话**：把 SQL 注入、无线攻击、EDR 绕过、漏洞利用开发等红队方法整理成可按需加载的 `SKILL.md` 文件，让 Claude 在对话中切换成对应攻击面的安全顾问。
+
+- **它是什么**：Claude-Red 是面向 Claude Skills 系统的进攻性安全知识库，目前覆盖 23 个类别、78 个技能。每个技能以结构化 `SKILL.md` 文件组织，包含特定攻击面的测试方法、工具、边界情况和进一步利用路径，例如 SQLi、SSTI、ADCS、云环境、移动端、无线协议和 Shellcode 等。
+
+- **能解决什么痛点**：安全人员在进行授权渗透测试、漏洞复现或 CTF 时，不必每次重新整理某类攻击面的检查清单、工具链和利用思路。面对 SQL 注入、WPA3、Kubernetes 逃逸等细分问题时，也能让 Claude 通过对应技能获得更聚焦的上下文，而不是依赖一份过于宽泛的通用提示词。
+
+- **适合谁用**：适合进行授权红队演练、漏洞赏金排查、安全研究和 CTF 的安全工程师，以及希望用 Claude 辅助学习攻击面分析、漏洞验证和专业报告编写的安全从业者。
+
+- **怎么上手**：按 README 的推荐方式克隆到 Claude Skills 目录：
+
+- **可以用在哪些场景**：
+  - 在授权 Web 渗透测试中加载 `offensive-sqli`、`offensive-ssrf` 或 `offensive-business-logic`，辅助梳理输入点、验证路径和业务流程绕过思路。
+  - 在企业无线安全评估中使用 WPA2/WPA3、Evil Twin、BLE、Zigbee 等细分技能，分别处理握手捕获、认证降级和物联网协议测试。
+  - 在内网红队演练或漏洞研究中，结合 Active Directory、EDR 绕过、权限提升、漏洞利用开发和数据外传等技能，按攻击链阶段组织分析和记录。
+
+- **技术看点**：项目没有构建复杂的运行时框架，而是采用可移植的 Markdown 技能文件和按需触发加载机制，降低了接入 Claude 环境的门槛，也避免一次性占用全部上下文。仓库同时提供类别目录、技能索引、`claude-skills.json` 清单和安装脚本，支持完整安装或通过 sparse checkout 只获取 Web、Active Directory 等部分目录。
+
+- **近期动向与发展方向**：8 月 25 日至 29 日出现一轮高密度更新，重点包括新增 20 个技能、扩展网络攻击与数据外传技能、重写 SSTI 技能、补充代理行为细节，以及同步更新 README、CHANGELOG 和 manifest；随后通过多个合并提交完善技能深度和覆盖面。项目创建于 2026 年 3 月，近期更新频率较高，但贡献者仅 5 人，当前演进仍主要由维护者及 Claude 生成或辅助完成的内容推动，方向明显偏向扩大攻击面覆盖和细化技能质量。
+
+- **同类对比**：暂无明显同类对标。它更接近面向 Claude 的进攻安全知识与提示上下文集合，而不是传统的漏洞扫描器、C2 框架或渗透测试自动化平台。
+
+- **注意事项**：项目面向的内容包含钓鱼、Shellcode、EDR 绕过、凭据获取和数据外传等高风险技术，只应在明确授权的资产、实验环境或 CTF 中使用。当前项目创建时间较短，虽然已有 3347 个 Star、534 个 Fork，但贡献者数量较少，11 个开放 Issue 也意味着部分内容仍可能需要校验和补充；技能文件提供的是方法论与操作上下文，不等同于经过充分验证的工具实现。README 结构完整，包含安装方式、分类索引、变更记录和安全说明，但批量更新技能或 manifest 可能导致目录内容、技能触发行为与既有 Claude 配置不一致，接入生产流程前应固定版本并逐项审核。
+
+- **GitHub**：[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：聚焦生成式 AI 安全与红队实践，在 GitHub 具备一定社区影响力。
+**技术栈偏好**：以 Python 为主，偏好 AI 安全测试、对抗性威胁建模与自动化安全工具开发。
+**核心领域**：生成式 AI 安全、LLM 红队、提示词攻击、对抗性 AI 与漏洞研究。
+
+---
+
+### ✨ fastrepl/anarlog (11399★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 
 ---
@@ -293,11 +277,11 @@
 
 ---
 
-### ✨ google-gemini/gemini-skills (7171★)
+### ✨ openhackai/OpenHack (2460★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Skills for the Gemini API, SDK and model/agent interactions
+- **它是什么**：The #1 Open Source Pentest Harness
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -307,37 +291,56 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+- **GitHub**：[openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
 
 ---
 
-### ✨ HKUDS/Vibe-Trading (20292★)
+### ✨ ZigZagBoi1/V14.00-v14.23-Research (855★)
 
-> **一句话**：把行情数据、因子研究、回测、交易执行和 LLM Agent 串成一套可通过命令行、API/MCP 和 Web 界面调用的个人交易研究系统。
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Vibe-Trading 是一个面向交易研究和自动化交易的 Python 项目，核心目标是让 Agent 具备数据获取、因子分析、策略开发、回测、下单和监控能力。README 显示它同时提供 FastAPI 后端、React 19 前端、PyPI 包、API/MCP 接入，并覆盖多语言文档与示例。近期版本还加入了策略开发管理器、影子账户、图像分析、IM 通道、印度股票、Binance USD-M 永续合约等模块。
+- **它是什么**：Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **能解决什么痛点**：交易研究经常需要在行情源、因子库、回测框架、券商接口和 LLM 工具之间反复粘合，Vibe-Trading 试图把这些能力整合到同一个 Agent 工作流里。对需要做量化实验的人来说，它也处理了一些容易踩坑的细节，例如 PIT-safe 基本面因子、不同市场交易成本、Binance 执行价与标记价拆分、不同数据源 fallback。
+- **GitHub**：[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)
 
-- **适合谁用**：适合熟悉 Python、希望用 LLM Agent 辅助投研和策略开发的量化研究员、个人交易者和金融数据工程师。也适合正在搭建内部投研自动化平台、需要 FastAPI/MCP 接口把交易能力接入其他 Agent 或工作流的团队。
 
-- **怎么上手**：`pip install vibe-trading-ai`
+---
 
-- **可以用在哪些场景**：可用于把论文或券商研报转成因子/策略并进入持续监控流程；可用于搭建支持 A 股、印度股票、Binance USD-M 等市场的数据研究和回测环境；也可用于通过 API/MCP 把行情查询、相关性分析、策略状态检查等能力接入自有 Agent、聊天机器人或内部投研系统。
+### ✨ debpalash/VoiceStudio (38812★)
 
-- **技术看点**：项目技术栈是 Python 3.11+、FastAPI 后端和 React 19 前端，并以 PyPI 包形式分发。近期设计重点包括多数据源路由、OpenAI-compatible LLM provider 扩展、Pydantic 环境配置集中化、MCP/API 模块化，以及策略生命周期管理中的 artifact store 和 IC/Sharpe 衰减监控。
+> **一句话**：在本地电脑上完成声音克隆、声音设计、视频配音、语音转写和有声书制作，把原本依赖在线语音服务的整套音频工作流集中到一个桌面应用中。
 
-- **近期动向与发展方向**：最近 20 条提交几乎都集中在 2026-07-10 到 2026-07-12，开发非常活跃，且不只是文档更新。近期重点是新增 Strategy Development Manager、扩展 Requesty/Kimi/opencode 等 LLM provider、完善 Binance USD-M 数据、修复 correlation/local loader/FastMCP 兼容问题，并强化 OCR、CI 环境变量检查和安全公告。提交中多次出现不同贡献者的 PR 合并，说明社区贡献正在进入维护者批量审核和集成阶段。
+- **它是什么**：VoiceStudio 是一款基于 Electron 的本地语音工作台，默认使用 `k2-fsa/OmniVoice`，支持声音克隆、文本转语音、视频配音、听写、转录、批量任务和有声书生成。项目覆盖 646 种语言，支持本地模型管理，并通过 Local API 和 MCP 接入其他应用或 AI Agent；远程服务属于可选项。
 
-- **同类对比**：暂无明显同类对标。README 没有直接声明对标某个量化框架或交易 Agent 项目；从功能边界看，它更像把量化研究框架、交易执行接口和 LLM Agent 编排合在一起，而不是单纯替代 backtrader、Zipline 或某个券商 SDK。
+- **能解决什么痛点**：需要处理敏感录音、内部会议或未公开内容时，可以把推理和音频数据留在本机，减少上传第三方服务的依赖。面对视频配音、长文本有声书和批量语音生成等任务，也不必分别拼接克隆、转写、时间轴和音频导出工具。
 
-- **注意事项**：项目创建于 2026-04-01，增长和迭代速度很快，但仍属于较新的项目，功能面很宽，破坏性变更和边界问题的概率需要预期管理。当前 open issues 为 9，说明公开问题数量不高，但近期提交里有不少兼容性修复和数据路由修复，生产环境使用前应先做沙盒验证。README 明确提示存在非官方 X 账号、Virtuals 项目和代币合约冒充风险，项目方声明未发行或背书任何 token，涉及钱包签名或交易授权时需要格外谨慎。
+- **适合谁用**：适合需要本地语音合成和声音克隆的内容创作者、播客制作人、配音团队及有声书制作者。也适合希望通过 Python 后端、Local API 或 MCP，把语音能力接入内部工具和 AI Agent 的开发者。
 
-- **GitHub**：[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- **怎么上手**：macOS/Linux 可直接执行 `curl -fsSL https://voicestudio.sh/install | sh` 安装最新 Electron 版本；从源码运行则执行 `git clone https://github.com/debpalash/VoiceStudio.git && cd VoiceStudio && bun install && bun run setup:api && bun run dev`。
+
+- **可以用在哪些场景**：为教育课程、产品演示或短视频批量制作多语言配音；把内部会议、访谈录音转成文字并生成可检索的语音资料；在本地写作或出版流程中，将长篇文本转换为有声书，并通过 MCP 交给 Agent 自动编排任务。
+
+- **技术看点**：采用 Electron 作为唯一桌面和 Web UI 外壳，Python 负责语音后端，同时支持本地模型、可选远程 Worker、Local API 和 MCP 集成。项目对硬件差异和运行稳定性投入较多，近期提交涉及 CUDA GPU 选择、Windows NVSMI 探测、端口恢复、可终止的 ASR sidecar 以及本地健康探测安全控制。
+
+- **近期动向与发展方向**：最近 20 条提交几乎全部集中在 2026-09-27 的后端稳定性、ASR 行为和 Electron 运行时修复，包括限制参考识别仅使用已安装模型、保留明确的远程 Provider 选择、修复端口被系统拒绝后的回退与恢复，以及隔离 sidecar 生命周期。近期重点明显是收敛桌面端和本地推理链路的边界、提升异常恢复能力，而不是扩展新的面向用户功能；项目当前有 79 位贡献者，更新活跃，但这批提交主要由核心维护者完成。
+
+- **同类对比**：项目明确将自己定位为开源、完全本地化的 ElevenLabs 替代方案，核心差异是本地运行和可控的模型、API、MCP 集成，而不是主要依赖云端语音服务。README 未提供与其他开源语音项目的系统性对比。
+
+- **注意事项**：首次使用需要下载语音模型，实际速度和显存、CPU、操作系统及所选引擎有关；从源码构建还需要 Node.js 22+、Bun、Rust/Cargo 和平台构建工具。项目采用 AGPL-3.0，模型另有各自许可证，商用前需要分别确认；克隆他人声音必须获得授权。项目创建于 2026-04-09、最近更新于 2026-09-27，拥有较高关注度但项目历史相对较短；README 文档覆盖安装、平台配置、引擎、性能和迁移，但 Electron 已取代旧版 Tauri，旧用户存在迁移成本。当前仅有 12 个开放 Issue，不能据此判断所有边缘平台和模型组合都已充分验证。
+
+- **GitHub**：[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
 #### 开发者 / 组织速览
 
-**技术影响力**：该组织拥有多个数万星 Python 项目，已在开源 AI 工具与 RAG 相关社区形成显著影响力。
-**技术栈偏好**：技术栈明显偏向 Python，重点围绕大模型应用、检索增强生成、智能体与自动化工具构建。
-**核心领域**：主要聚焦数据智能、生成式 AI、RAG 系统、AI 教育与通用智能应用基础设施。
+**技术影响力**：以开源个人开发者身份获得较高社区关注，代表项目 VoiceStudio 具备显著传播力。
+**技术栈偏好**：以 Python 为主，兼顾 Zig 与 Rust，偏好跨语言探索和高性能工具开发。
+**核心领域**：主要聚焦语音技术、人工智能应用及开发者工具。
