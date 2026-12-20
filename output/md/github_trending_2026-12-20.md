@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ google/GNM (3662★)
+### ✨ google/GNM (3968★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ HiveForensics-AI/knolo-core (631★)
+### ✨ HiveForensics-AI/knolo-core (720★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -39,7 +39,7 @@
 
 ---
 
-### ✨ Leonxlnx/cinetic (6176★)
+### ✨ Leonxlnx/cinetic (6591★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -58,7 +58,7 @@
 
 ---
 
-### ✨ ag-ui-protocol/ag-ui (23171★)
+### ✨ ag-ui-protocol/ag-ui (23263★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -161,7 +161,7 @@
 
 ---
 
-### ✨ sickn33/agentic-awesome-skills (52495★)
+### ✨ sickn33/agentic-awesome-skills (52663★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -180,7 +180,7 @@
 
 ---
 
-### ✨ google-research/harness2 (30611★)
+### ✨ google-research/harness2 (30783★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -234,7 +234,7 @@
 
 ---
 
-### ✨ fastrepl/anarlog (11399★)
+### ✨ fastrepl/anarlog (11599★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -277,7 +277,7 @@
 
 ---
 
-### ✨ openhackai/OpenHack (2460★)
+### ✨ openhackai/OpenHack (2743★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -292,25 +292,6 @@
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
 - **GitHub**：[openhackai/OpenHack](https://github.com/openhackai/OpenHack)
-
-
----
-
-### ✨ ZigZagBoi1/V14.00-v14.23-Research (855★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)
 
 
 ---
