@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ NVIDIA/NOCA (10499★)
+### ✨ NVIDIA/NOCA (10968★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ google/GNM (8810★)
+### ✨ google/GNM (8916★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -39,7 +39,7 @@
 
 ---
 
-### ✨ deepseek-ai/3FS (12435★)
+### ✨ deepseek-ai/3FS (12510★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -93,25 +93,6 @@
 
 ---
 
-### ✨ sickn33/agentic-awesome-skills (54603★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-
----
-
 ### ✨ HKUDS/Vibe-Trading (20292★)
 
 > **一句话**：把行情数据、因子研究、回测、交易执行和 LLM Agent 串成一套可通过命令行、API/MCP 和 Web 界面调用的个人交易研究系统。
@@ -144,7 +125,7 @@
 
 ---
 
-### ✨ NVIDIA/garak (12810★)
+### ✨ NVIDIA/garak (12879★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -163,7 +144,7 @@
 
 ---
 
-### ✨ google-research/harness2 (32883★)
+### ✨ google-research/harness2 (33003★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -217,7 +198,7 @@
 
 ---
 
-### ✨ openhackai/OpenHack (5528★)
+### ✨ openhackai/OpenHack (5697★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -236,7 +217,7 @@
 
 ---
 
-### ✨ MengTo/Skills (13509★)
+### ✨ MengTo/Skills (13625★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -279,7 +260,7 @@
 
 ---
 
-### ✨ twbs/bootstrap (175566★)
+### ✨ twbs/bootstrap (175633★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -298,7 +279,7 @@
 
 ---
 
-### ✨ nextlevelbuilder/ui-ux-pro-max-skill (168137★)
+### ✨ nextlevelbuilder/ui-ux-pro-max-skill (168409★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -317,7 +298,7 @@
 
 ---
 
-### ✨ fastrepl/anarlog (13643★)
+### ✨ fastrepl/anarlog (13768★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -363,7 +344,7 @@
 
 ---
 
-### ✨ Jakubantalik/transitions.dev (7772★)
+### ✨ Jakubantalik/transitions.dev (7869★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -382,7 +363,7 @@
 
 ---
 
-### ✨ vitejs/vite (84963★)
+### ✨ vitejs/vite (85012★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -401,7 +382,7 @@
 
 ---
 
-### ✨ Leonxlnx/cinetic (11236★)
+### ✨ Leonxlnx/cinetic (11475★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -420,7 +401,7 @@
 
 ---
 
-### ✨ hacksider/Deep-Live-Cam (101297★)
+### ✨ hacksider/Deep-Live-Cam (101441★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
