@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ NVIDIA/NOCA (9339★)
+### ✨ NVIDIA/NOCA (10499★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ google/GNM (8415★)
+### ✨ google/GNM (8810★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -39,7 +39,7 @@
 
 ---
 
-### ✨ deepseek-ai/3FS (12242★)
+### ✨ deepseek-ai/3FS (12435★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -93,7 +93,7 @@
 
 ---
 
-### ✨ sickn33/agentic-awesome-skills (54306★)
+### ✨ sickn33/agentic-awesome-skills (54603★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -144,7 +144,7 @@
 
 ---
 
-### ✨ NVIDIA/garak (12626★)
+### ✨ NVIDIA/garak (12810★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -163,7 +163,7 @@
 
 ---
 
-### ✨ google-research/harness2 (32593★)
+### ✨ google-research/harness2 (32883★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -217,7 +217,7 @@
 
 ---
 
-### ✨ openhackai/OpenHack (5166★)
+### ✨ openhackai/OpenHack (5528★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -236,7 +236,7 @@
 
 ---
 
-### ✨ MengTo/Skills (13268★)
+### ✨ MengTo/Skills (13509★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -279,7 +279,7 @@
 
 ---
 
-### ✨ twbs/bootstrap (175468★)
+### ✨ twbs/bootstrap (175566★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -298,7 +298,7 @@
 
 ---
 
-### ✨ nextlevelbuilder/ui-ux-pro-max-skill (167586★)
+### ✨ nextlevelbuilder/ui-ux-pro-max-skill (168137★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -317,7 +317,7 @@
 
 ---
 
-### ✨ fastrepl/anarlog (13378★)
+### ✨ fastrepl/anarlog (13643★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -363,7 +363,7 @@
 
 ---
 
-### ✨ Jakubantalik/transitions.dev (7577★)
+### ✨ Jakubantalik/transitions.dev (7772★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -382,7 +382,7 @@
 
 ---
 
-### ✨ vitejs/vite (84853★)
+### ✨ vitejs/vite (84963★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -401,7 +401,7 @@
 
 ---
 
-### ✨ Leonxlnx/cinetic (10704★)
+### ✨ Leonxlnx/cinetic (11236★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -420,7 +420,7 @@
 
 ---
 
-### ✨ hacksider/Deep-Live-Cam (100859★)
+### ✨ hacksider/Deep-Live-Cam (101297★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
