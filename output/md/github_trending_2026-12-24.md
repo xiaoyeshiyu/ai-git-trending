@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ nextlevelbuilder/ui-ux-pro-max-skill (169449★)
+### ✨ nextlevelbuilder/ui-ux-pro-max-skill (169835★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ google-gemini/demolab (9111★)
+### ✨ google-gemini/demolab (9291★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -74,7 +74,7 @@
 
 ---
 
-### ✨ NVIDIA/NOCA (11908★)
+### ✨ NVIDIA/NOCA (12169★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -144,7 +144,7 @@
 
 ---
 
-### ✨ kalil0321/reverse-api-engineer (9513★)
+### ✨ kalil0321/reverse-api-engineer (9825★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -187,7 +187,7 @@
 
 ---
 
-### ✨ hacksider/Deep-Live-Cam (101677★)
+### ✨ hacksider/Deep-Live-Cam (101835★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -241,7 +241,7 @@
 
 ---
 
-### ✨ BerriAI/litellm (65710★)
+### ✨ BerriAI/litellm (65762★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -260,7 +260,7 @@
 
 ---
 
-### ✨ fastrepl/anarlog (13986★)
+### ✨ fastrepl/anarlog (14102★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -350,7 +350,7 @@
 
 ---
 
-### ✨ anthropics/sandbox-runtime (8212★)
+### ✨ anthropics/sandbox-runtime (8316★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -369,7 +369,7 @@
 
 ---
 
-### ✨ pydantic/monty (9780★)
+### ✨ pydantic/monty (9826★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -388,7 +388,7 @@
 
 ---
 
-### ✨ Thysrael/Horizon (16660★)
+### ✨ Thysrael/Horizon (16855★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -407,7 +407,7 @@
 
 ---
 
-### ✨ x119/OpenIHU (194★)
+### ✨ x119/OpenIHU (216★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
