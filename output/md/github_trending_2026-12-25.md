@@ -1,7 +1,26 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ ccch1mneyyy/dsh-Go (76980★)
+### ✨ Thysrael/Horizon (17889★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+
+
+---
+
+### ✨ ccch1mneyyy/dsh-Go (77480★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +39,7 @@
 
 ---
 
-### ✨ google-gemini/demolab (9924★)
+### ✨ google-gemini/demolab (10107★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -74,7 +93,7 @@
 
 ---
 
-### ✨ mlflow/mlflow (30183★)
+### ✨ mlflow/mlflow (30271★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -93,7 +112,7 @@
 
 ---
 
-### ✨ nextlevelbuilder/ui-ux-pro-max-skill (171305★)
+### ✨ nextlevelbuilder/ui-ux-pro-max-skill (171602★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -112,7 +131,7 @@
 
 ---
 
-### ✨ kalil0321/reverse-api-engineer (11008★)
+### ✨ kalil0321/reverse-api-engineer (11353★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -131,7 +150,7 @@
 
 ---
 
-### ✨ Gamer92000/echo-dot-assist (3590★)
+### ✨ Gamer92000/echo-dot-assist (3703★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -150,7 +169,7 @@
 
 ---
 
-### ✨ ccch1mneyyy/dsh-TUI (9558★)
+### ✨ ccch1mneyyy/dsh-TUI (9626★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -169,7 +188,7 @@
 
 ---
 
-### ✨ pydantic/monty (10088★)
+### ✨ pydantic/monty (10172★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -188,7 +207,7 @@
 
 ---
 
-### ✨ armanlife/arman-vpn-client (2272★)
+### ✨ armanlife/arman-vpn-client (2432★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -207,7 +226,7 @@
 
 ---
 
-### ✨ thesysdev/openui (25645★)
+### ✨ thesysdev/openui (25883★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -226,7 +245,7 @@
 
 ---
 
-### ✨ BerriAI/litellm (65967★)
+### ✨ BerriAI/litellm (66018★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -245,7 +264,7 @@
 
 ---
 
-### ✨ 0x0funky/agent-sprite-forge (7266★)
+### ✨ 0x0funky/agent-sprite-forge (7350★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
