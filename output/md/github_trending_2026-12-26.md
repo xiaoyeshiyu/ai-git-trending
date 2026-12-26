@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ Thysrael/Horizon (19005★)
+### ✨ Thysrael/Horizon (19404★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ 0x0funky/agent-sprite-forge (7787★)
+### ✨ 0x0funky/agent-sprite-forge (7939★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -39,7 +39,7 @@
 
 ---
 
-### ✨ nextlevelbuilder/ui-ux-pro-max-skill (172523★)
+### ✨ nextlevelbuilder/ui-ux-pro-max-skill (172797★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -58,7 +58,7 @@
 
 ---
 
-### ✨ google/or-tools (15075★)
+### ✨ google/or-tools (15182★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -77,7 +77,7 @@
 
 ---
 
-### ✨ kalil0321/reverse-api-engineer (12332★)
+### ✨ kalil0321/reverse-api-engineer (12655★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -131,7 +131,7 @@
 
 ---
 
-### ✨ thesysdev/openui (26478★)
+### ✨ thesysdev/openui (26675★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -185,7 +185,7 @@
 
 ---
 
-### ✨ google-gemini/demolab (10588★)
+### ✨ google-gemini/demolab (10701★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -204,7 +204,7 @@
 
 ---
 
-### ✨ future-agi/future-agi (6220★)
+### ✨ future-agi/future-agi (6387★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -223,7 +223,7 @@
 
 ---
 
-### ✨ sergebulaev/linkedin-skills (7001★)
+### ✨ sergebulaev/linkedin-skills (7159★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -242,7 +242,7 @@
 
 ---
 
-### ✨ meta/astryx (37677★)
+### ✨ meta/astryx (37771★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -261,7 +261,7 @@
 
 ---
 
-### ✨ RxinnotRstar/Rxinns-video-museum (6142★)
+### ✨ RxinnotRstar/Rxinns-video-museum (6280★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -301,3 +301,38 @@
 **技术影响力**：在开源数据与文档智能领域具备较强社区号召力，依托高星项目形成了较高的技术可见度与行业影响。
 **技术栈偏好**：明显以 Python 为主，技术方向集中在数据处理、文档解析、布局分析与相关智能工具链。
 **核心领域**：主要聚焦开放数据集、PDF/文档抽取、版面理解与文档智能应用。
+
+---
+
+### ✨ agegr/pi-web (1889★)
+
+> **一句话**：把本地 pi coding agent 的命令行会话搬到浏览器里，左侧看项目文件和历史会话，右侧继续聊天、看工具调用、预览代码和配置模型。
+
+- **它是什么**：Pi Web 是 pi coding agent 的本地 Web UI，会读取本机 `~/.pi/agent/sessions` 下的会话文件，并在浏览器中展示历史对话、实时聊天、工具调用结果和 Markdown 内容。它还内置项目文件浏览、源码 / 图片 / 音频 / PDF / DOCX 预览、模型配置、API Key 管理、技能开关、Git worktree 切换等功能，让原本分散在 CLI、文件系统和配置文件里的操作集中到一个界面里。
+
+- **能解决什么痛点**：使用 CLI agent 时，历史会话通常埋在终端滚动记录或本地 session 文件里，想回到某个项目、某次上下文或某条消息继续工作比较麻烦；Pi Web 可以按项目浏览会话，并支持从早期消息继续或 fork 出新会话。另一个痛点是边让 agent 修改代码边查看项目文件不方便，它把文件树、文件预览、diff 查看和聊天窗口放在同一工作区里，适合跟踪 agent 的实际改动。
+
+- **适合谁用**：适合已经在使用 `pi coding agent` 的开发者，尤其是频繁处理多项目、多会话、长上下文任务的人。也适合希望用浏览器界面管理模型、API Key、技能开关和本地项目文件的 TypeScript / Web 开发者。
+
+- **怎么上手**：`npx @agegr/pi-web@latest`，然后打开 `http://localhost:30141`。
+
+- **可以用在哪些场景**：
+  1. 接手一个已有代码库时，用 Pi Web 一边浏览项目文件，一边让 pi agent 分析模块、生成修改方案或执行代码变更。
+  2. 多次尝试同一个需求的不同实现路线时，从历史消息继续或 fork 新会话，避免把试验过程混在同一条 CLI 对话里。
+  3. 在多个 Git worktree 或分支间工作时，通过侧边栏切换 checkout，让新会话和文件浏览跟随当前工作区。
+
+- **技术看点**：项目基于 TypeScript 和 Next.js 风格目录组织，后端 API 覆盖 agent 会话驱动、SSE 实时事件、文件访问、模型配置、技能管理和 session 解析。设计上比较重视本地安全边界，README 明确说明文件浏览和预览范围限制在选中的项目目录及会话中出现过的工作目录。
+
+- **近期动向与发展方向**：最近提交非常密集，7 月 16 日到 22 日连续发布多个版本，并集中加入文件上传、键盘快捷键、shell 命令前缀、Git-aware diff viewer、自动会话命名、headless 自定义 TUI 渲染等能力。提交记录显示核心维护者 Alex Yang 仍在高频迭代，同时有外部贡献者参与功能和修复，当前方向是把 Pi Web 从“会话浏览器”扩展成更完整的本地 agent 工作台。
+
+- **同类对比**：暂无明显同类对标。README 主要强调它与 pi CLI 共享同一份本地 session，并提供比命令行更清晰的 Markdown、工具调用、会话浏览和项目导航界面。
+
+- **注意事项**：项目创建时间较新，但 Stars 增长和提交频率都很高，说明热度和迭代速度不错；同时快速发布也意味着功能和交互仍可能变化。当前 Open Issues 为 16，数量不高，但近期有多条 shell 执行、IME、文件预览宽度等修复提交，说明复杂交互还在打磨中。它依赖本地 pi agent 的目录结构和配置文件，未使用 pi coding agent 的用户需要先理解 pi 的会话、模型配置和工作目录机制。
+
+- **GitHub**：[agegr/pi-web](https://github.com/agegr/pi-web)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：在前端与内容型工具圈有一定可见度，`pi-web` 的高星表现说明其作品具备较强传播力，但整体更偏独立开发者影响力。
+**技术栈偏好**：主要偏向 TypeScript 与 JavaScript，辅以少量 HTML，风格上更接近 Web 应用、交互工具和前端演示类项目。
+**核心领域**：主要聚焦浏览器端产品、可视化表达和轻量工具开发，尤其擅长把信息组织、展示与交互做成可用的 Web 体验。
