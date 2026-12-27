@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ Thysrael/Horizon (19855★)
+### ✨ Thysrael/Horizon (20556★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ 0x0funky/agent-sprite-forge (8184★)
+### ✨ 0x0funky/agent-sprite-forge (8661★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -39,191 +39,39 @@
 
 ---
 
-### ✨ nextlevelbuilder/ui-ux-pro-max-skill (173199★)
+### ✨ Panniantong/Agent-Reach (88026★)
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+> **一句话**：把 Twitter、Reddit、YouTube、GitHub、B站、小红书等站点的读取和搜索能力打包成一套 CLI，让 AI Agent 能按需访问互联网内容。
 
-- **它是什么**：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+- **它是什么**：Agent Reach 是一个面向 AI Agent 的互联网访问能力层，重点不是重写各平台客户端，而是帮 Agent 选择、安装、检测和切换可用的上游工具。它通过 `agent-reach doctor` 检查各平台通道状态，并为网页、YouTube、RSS、GitHub、B站、Twitter、小红书、Reddit 等渠道提供不同的接入路径。
 
-- **GitHub**：[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- **能解决什么痛点**：开发者让 Agent 查资料时，经常卡在平台 API 收费、匿名访问被封、Cookie 配置复杂、抓回 HTML 不可读等问题上。Agent Reach 把这些平台的安装、登录态配置、后端选择和健康检查集中处理，减少为每个站点单独踩坑的成本。
 
+- **适合谁用**：适合经常使用 Claude Code、Cursor、Windsurf、OpenClaw 等命令行 Agent 的开发者。也适合需要让 Agent 批量读取社交平台、视频字幕、GitHub 仓库、RSS 信息源的研究员、运营分析人员和 Python 工程师。
 
----
+- **怎么上手**：把这句话发给你的 AI Agent：`帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md`
 
-### ✨ google/or-tools (15430★)
+- **可以用在哪些场景**：让 Agent 总结 YouTube 或 B站技术视频内容；让 Agent 搜索 Reddit、Twitter/X、小红书上的产品反馈和问题讨论；让 Agent 读取 GitHub 仓库、Issue、RSS 源并整理成调研报告。
 
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+- **技术看点**：项目采用“每个平台 = 首选后端 + 备选后端”的有序路由设计，例如 B站优先走 `bili-cli`，小红书走 OpenCLI / MCP / CLI 组合，网页走 Jina Reader。它强调真实探测可用性，而不是只检查命令是否存在，这对长期维护多平台抓取能力比较关键。
 
-- **它是什么**：Google's Operations Research tools:
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+- **近期动向与发展方向**：最近提交显示项目仍在扩展平台覆盖，9 月新增了 Boss直聘 channel，支持岗位搜索和 JD 全文读取。8 月集中处理了 Windows CI、Git Bash 兼容、URL 编码、子进程 UTF-8 解码、小红书容器失败处理、雪球热帖限制等问题，说明维护重点包括跨平台稳定性、渠道可用性和社区 PR 合并。
 
-- **GitHub**：[google/or-tools](https://github.com/google/or-tools)
+- **同类对比**：README 没有直接对标某个完整竞品。它与单个平台 CLI 的差异在于不绑定某一个站点或某一种抓取实现，而是把多个上游工具组织成 Agent 可用的能力层，并通过 doctor 和路由机制处理后端失效问题。
 
+- **注意事项**：项目创建时间为 2026-02-24，增长很快，但仍属于较新的项目；当前有 174 个 open issues，需要关注平台风控变化带来的维护压力。涉及 Twitter、小红书、Reddit、Facebook、Instagram 等登录态或 Cookie 的功能时，存在账号限制或封禁风险，README 也建议使用专用小号。部分能力依赖外部 CLI、浏览器登录态、MCP 或本地环境配置，上手体验会比纯 Python 包更依赖机器环境。
 
----
-
-### ✨ kalil0321/reverse-api-engineer (13150★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-
-
----
-
-### ✨ anthropics/claude-code-action (8975★)
-
-> **一句话**：它把 Claude Code 接入 GitHub Actions，让 Claude 直接在 Issue 和 Pull Request 中回答问题、审查代码，并按指令提交修改。
-
-- **它是什么**：这是一个基于 TypeScript 的 GitHub Action，能够根据 `@claude` 提及、Issue 分配或工作流中的明确提示词自动选择执行模式。它支持代码问答、PR Review、代码修改、GitHub API 与文件操作，并可通过结构化 JSON 输出结果供后续自动化步骤使用。
-
-- **能解决什么痛点**：团队不需要手动复制 PR diff 或 Issue 内容给 AI，Claude 可以在 GitHub 的评论和审查流程中直接读取上下文并反馈。对于重复性的代码审查、Issue 分类、文档同步和仓库维护任务，也不必为每种流程单独编写一套 AI 集成。
-
-- **适合谁用**：使用 GitHub Actions 管理 CI/CD、希望把 AI 接入 PR 和 Issue 流程的软件团队；需要自动进行代码审查、Issue 分诊、定期维护或代码修改的开发者和 SRE 团队。
-
-- **怎么上手**：在 Claude Code 终端中执行 `/install-github-app`，按向导安装 GitHub App 并配置必要的 Secrets；该快捷方式目前适用于 Anthropic 直连 API，Bedrock、Vertex AI 和 Microsoft Foundry 需要按照云厂商文档手动配置。
-
-- **可以用在哪些场景**：
-  - 为每个新建或更新的 Pull Request 自动执行代码审查，并按团队检查清单评论问题。
-  - 对外部贡献者提交的 PR 进行特殊审查，降低权限风险并统一反馈格式。
-  - 定时检查仓库健康状况、同步文档，或根据 Issue 内容自动分类和添加标签。
-
-- **技术看点**：项目将 Claude Code SDK 能力封装为统一的 GitHub Action，通过 `prompt` 和 `claude_args` 配置交互与执行参数，并支持 Anthropic API、Amazon Bedrock、Google Vertex AI 和 Microsoft Foundry。Action 在用户自己的 GitHub Runner 上运行，模型请求则发送到所选的模型服务商，部署边界相对清晰。
-
-- **近期动向与发展方向**：最近 20 条提交几乎全部围绕 Claude Code 与 Agent SDK 的连续版本升级，更新频率接近每日一次，说明项目重点是跟进底层代理能力和版本兼容性。近期还将集成测试固定到 `claude-opus-5`，更关注测试结果稳定性；当前未看到近期重大功能重构或明显的功能扩展提交。
-
-- **同类对比**：暂无明显同类对标。README 主要强调与 Claude Code、GitHub Actions 及多种云端模型托管服务的集成方式，没有列出直接竞品。
-
-- **注意事项**：项目创建于 2025 年 5 月，已获得 8975 个 Stars 和 2156 个 Forks，并有 141 位贡献者，且近期更新非常活跃；但同时有 805 个 Open Issues，使用时应关注具体版本的已知问题。首次配置需要仓库管理员安装 GitHub App、添加 Secrets 并正确设置权限，涉及自动改代码和提交变更时还应重点审查 Token 权限、触发条件、外部贡献者访问范围及提交签名策略。项目提供了安装、迁移、云厂商、安全和限制说明，但从 v0.x 升级到 v1.0 可能涉及配置调整，建议先阅读 Migration Guide。
-
-- **GitHub**：[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)
+- **GitHub**：[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
 #### 开发者 / 组织速览
 
-**技术影响力**：拥有大量关注者与高星仓库，是 AI 开发工具与实践生态中影响力突出的组织。
-**技术栈偏好**：主要使用 Python、Jupyter Notebook 和 TypeScript，覆盖 AI 实践、交互式教程与开发工具。
-**核心领域**：聚焦生成式 AI、Claude 开发工具、提示工程及行业应用。
+**技术影响力**：以个人开发者身份在 AI Agent 开源社区具备较高影响力，代表项目获得显著关注。
+**技术栈偏好**：以 Python 为主，辅以 TypeScript 和 Shell，偏好自动化工具、开发者工具与 Agent 生态技术。
+**核心领域**：主要聚焦 AI Agent、Claude Code 生态及智能开发与信息获取工具。
 
 ---
 
-### ✨ thesysdev/openui (26930★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：The Open Standard for Generative UI
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[thesysdev/openui](https://github.com/thesysdev/openui)
-
-
----
-
-### ✨ alibaba/open-code-review (22910★)
-
-> **一句话**：把 Git diff 或完整文件交给可配置的 LLM Agent，结合确定性的文件筛选、规则匹配和行号定位，输出可直接落到代码行上的审查意见。
-
-- **它是什么**：OpenCodeReview 是阿里巴巴开源的 AI 代码审查 CLI，能够审查暂存区、未提交改动、分支差异和单个提交，也支持对整个目录或文件做全量扫描。它会读取相关源码、搜索代码库上下文，并通过 OpenAI、Anthropic 等兼容接口生成结构化的行级评论，同时内置 NPE、线程安全、XSS、SQL 注入等多语言规则。
-
-- **能解决什么痛点**：大规模变更中，通用 Agent 可能只抽查部分文件，导致重要改动漏审；它通过确定性的文件选择、文件分组和规则匹配约束审查范围。AI 评论经常出现文件或行号漂移、误报过多时，它还通过独立的定位与反思模块提高评论落点准确性，并以较低 token 消耗换取更高 Precision。
-
-- **适合谁用**：需要在 GitHub Actions、GitLab CI、Gerrit 等流水线中执行自动审查的团队；维护 Java、Go、Python、JavaScript/TypeScript 等多语言代码库，并希望统一配置安全、并发和缺陷规则的研发组织。
-
-- **怎么上手**：先安装并配置模型，再在项目目录执行：
-
-- **可以用在哪些场景**：
-  - 在合并请求或分支合并前审查新增代码，自动输出带文件和行号的 JSON 报告供 CI 消费。
-  - 对接企业内部 OpenAI 兼容模型或 Anthropic API，在 Java 后端、Go 服务和前端项目中统一执行安全与可靠性审查。
-  - 接手缺少 Git 历史或审查规则不完整的遗留目录时，通过 `ocr scan --path` 对整个目录进行代码审计。
-
-- **技术看点**：项目采用“确定性流水线 + LLM Agent”的混合架构：文件选择、分组、规则匹配和评论定位由工程逻辑约束，Agent 负责动态读取上下文和分析问题。README 给出的基准测试覆盖 50 个开源仓库、200 个真实 PR 和 10 种语言，强调在降低 token 消耗的同时提升 Precision 和 F1，但 Recall 低于通用 Agent，明确选择了“少报误报、接受部分漏报”的取舍。
-
-- **近期动向与发展方向**：最近 20 条提交覆盖 2026-09-07 至 2026-09-12，提交频率高，153 名贡献者仍在持续参与。近期重点以稳定性和工程化修复为主，包括让预览与实际执行使用同一文件选择逻辑、原子写入报告、完善信号转发和超时处理、限制 MCP 关闭阶段；同时持续扩展能力，如加入 Rego 策略审查、OCaml/ReasonML 支持、会话对比页面，以及 effort、token 预算和推理强度等审查控制。整体方向是增强 CI 和多 Agent 集成能力，并提高大规模审查的可控性。
-
-- **同类对比**：README 明确将 Claude Code 等通用 Agent 作为对比对象。OpenCodeReview 更强调固定的审查流程、精确的评论定位和较低 token 消耗，适合批量、可重复的 CI 审查；通用 Agent 在 Recall 和开放式探索能力上可能更强，但审查范围、输出位置和质量稳定性更难约束。
-
-- **注意事项**：首次使用需要配置 LLM 提供商、API Key 和模型，并要求 Git `>= 2.41`，实际成本和效果仍取决于模型及上下文配置。项目近期更新活跃，但仍有 150 个 Open Issues，新增模型、规则、Agent 行为和 CLI 参数较多，接入生产流水线前应固定版本并验证输出格式。README 也明确承认其 Recall 低于通用 Agent，因此不应把自动审查结果视为完整缺陷证明；同时需要结合企业代码保密要求评估源码发送到外部模型的风险。
-
-- **GitHub**：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：阿里巴巴是全球知名的开源技术组织，在 Java 生态与企业级软件领域拥有广泛影响力。
-**技术栈偏好**：以 Java 为核心，辅以 Kotlin，重点投入于高性能基础组件、开发工具与分布式技术。
-**核心领域**：主要聚焦云原生、微服务、中间件、数据集成及企业级应用开发。
-
----
-
-### ✨ google-gemini/demolab (10869★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[google-gemini/demolab](https://github.com/google-gemini/demolab)
-
-
----
-
-### ✨ future-agi/future-agi (6576★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[future-agi/future-agi](https://github.com/future-agi/future-agi)
-
-
----
-
-### ✨ sergebulaev/linkedin-skills (7376★)
+### ✨ sergebulaev/linkedin-skills (7708★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -242,11 +90,11 @@
 
 ---
 
-### ✨ meta/astryx (37893★)
+### ✨ google/or-tools (15760★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：An open source design system that's fully customizable and agent ready
+- **它是什么**：Google's Operations Research tools:
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -256,26 +104,7 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[meta/astryx](https://github.com/meta/astryx)
-
-
----
-
-### ✨ RxinnotRstar/Rxinns-video-museum (6411★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：收录某些奇怪的视频。
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)
+- **GitHub**：[google/or-tools](https://github.com/google/or-tools)
 
 
 ---
@@ -301,6 +130,63 @@
 **技术影响力**：在开源数据与文档智能领域具备较强社区号召力，依托高星项目形成了较高的技术可见度与行业影响。
 **技术栈偏好**：明显以 Python 为主，技术方向集中在数据处理、文档解析、布局分析与相关智能工具链。
 **核心领域**：主要聚焦开放数据集、PDF/文档抽取、版面理解与文档智能应用。
+
+---
+
+### ✨ google-gemini/demolab (11108★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Skills, prompts, and scripts used to build and reproduce Gemini model demos
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[google-gemini/demolab](https://github.com/google-gemini/demolab)
+
+
+---
+
+### ✨ openai/whisper (116017★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Robust Speech Recognition via Large-Scale Weak Supervision
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[openai/whisper](https://github.com/openai/whisper)
+
+
+---
+
+### ✨ HeyPuter/everything (13495★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：We're rebuilding and open-sourcing the world’s software from scratch.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[HeyPuter/everything](https://github.com/HeyPuter/everything)
+
 
 ---
 
@@ -336,3 +222,40 @@
 **技术影响力**：在前端与内容型工具圈有一定可见度，`pi-web` 的高星表现说明其作品具备较强传播力，但整体更偏独立开发者影响力。
 **技术栈偏好**：主要偏向 TypeScript 与 JavaScript，辅以少量 HTML，风格上更接近 Web 应用、交互工具和前端演示类项目。
 **核心领域**：主要聚焦浏览器端产品、可视化表达和轻量工具开发，尤其擅长把信息组织、展示与交互做成可用的 Web 体验。
+
+---
+
+### ✨ lusor-ai/lusor (1419★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[lusor-ai/lusor](https://github.com/lusor-ai/lusor)
+
+
+---
+
+### ✨ NVIDIA/warp (7855★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[NVIDIA/warp](https://github.com/NVIDIA/warp)
