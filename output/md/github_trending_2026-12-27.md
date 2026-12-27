@@ -1,7 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ Thysrael/Horizon (20556★)
+### ✨ Thysrael/Horizon (20858★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -20,7 +20,7 @@
 
 ---
 
-### ✨ 0x0funky/agent-sprite-forge (8661★)
+### ✨ 0x0funky/agent-sprite-forge (8834★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -71,7 +71,7 @@
 
 ---
 
-### ✨ sergebulaev/linkedin-skills (7708★)
+### ✨ sergebulaev/linkedin-skills (7909★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -90,7 +90,7 @@
 
 ---
 
-### ✨ google/or-tools (15760★)
+### ✨ google/or-tools (15877★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -133,7 +133,7 @@
 
 ---
 
-### ✨ google-gemini/demolab (11108★)
+### ✨ google-gemini/demolab (11223★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -152,7 +152,7 @@
 
 ---
 
-### ✨ openai/whisper (116017★)
+### ✨ openai/whisper (116200★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -171,7 +171,26 @@
 
 ---
 
-### ✨ HeyPuter/everything (13495★)
+### ✨ yushui2022/Moltskin-Browser (1066★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
+
+
+---
+
+### ✨ HeyPuter/everything (14104★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -225,7 +244,7 @@
 
 ---
 
-### ✨ lusor-ai/lusor (1419★)
+### ✨ lusor-ai/lusor (1606★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -244,7 +263,7 @@
 
 ---
 
-### ✨ NVIDIA/warp (7855★)
+### ✨ NVIDIA/warp (8002★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
