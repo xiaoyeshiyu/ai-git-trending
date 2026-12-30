@@ -61,7 +61,7 @@
 
 ---
 
-### ✨ 0x0funky/agent-sprite-forge (14485★)
+### ✨ 0x0funky/agent-sprite-forge (14688★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -179,7 +179,7 @@
 
 ---
 
-### ✨ BitterSecurity/Decepticon (31562★)
+### ✨ BitterSecurity/Decepticon (31946★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -230,7 +230,7 @@
 
 ---
 
-### ✨ thisnick/agent-wechat (5746★)
+### ✨ thisnick/agent-wechat (5767★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -365,11 +365,11 @@
 
 ---
 
-### ✨ physicsdolphin/nv-uefi-unlocker (5392★)
+### ✨ physicsdolphin/nv-uefi-unlocker (5728★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+- **它是什么**：UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -384,7 +384,7 @@
 
 ---
 
-### ✨ yushui2022/Moltskin-Browser (2639★)
+### ✨ yushui2022/Moltskin-Browser (2768★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -427,7 +427,7 @@
 
 ---
 
-### ✨ togg53192-cmd/jailbreaks (32544★)
+### ✨ togg53192-cmd/jailbreaks (32845★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
