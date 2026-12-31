@@ -1,67 +1,7 @@
 ## 今日热点：GitHub 热门趋势
 今天的热门项目覆盖了多个技术方向，具体项目摘要如下：
 
-### ✨ cursor/plugins (9266★)
-
-> **一句话**：把 Cursor 的开发工作流、企业 SaaS、办公协作和金融服务接入整理成可安装的插件目录，让 AI 编程代理能够直接调用这些服务完成具体任务。
-
-- **它是什么**：这是 Cursor 官方插件规范和插件集合仓库，每个插件都是独立目录，并通过 `.cursor-plugin/plugin.json` 描述插件元数据。内容覆盖两类能力：一类是代码开发与代理工作流，例如 `cursor-sdk`、`orchestrate`、`pr-review-canvas`；另一类是 Gmail、Google Drive、Salesforce、GitHub、Zoom、HubSpot 等服务的远程 MCP 集成。
-
-- **能解决什么痛点**：开发者不必为每个 SaaS 服务单独查找 MCP 配置、认证方式和 Cursor 使用说明。团队也可以用统一的插件清单和 manifest 管理代码审查、文档处理、并行代理、CRM 查询等重复性工作流。
-
-- **适合谁用**：使用 Cursor 编写代码、做代码审查或构建 Agent 工作流的开发者；需要让 AI 访问企业邮箱、日历、CRM、会议记录、财务系统或营销平台的工程团队。
-
-- **怎么上手**：README 只展示插件目录和市场描述，未提供统一的安装命令或最小代码示例；可先进入目标插件目录查看其 `.cursor-plugin/plugin.json` 和对应 README。文档未提供快速上手示例。
-
-- **可以用在哪些场景**：
-  - 在 Cursor 中连接 GitHub、Linear 类似的研发协作服务，查询 Issue、管理 Pull Request 并辅助 Actions 或代码审查。
-  - 让销售或客户成功团队通过 Cursor 搜索 Salesforce、HubSpot、Intercom 中的客户、交易和工单信息。
-  - 在编写方案或汇报材料时，读取 Google Drive、Docs、Sheets、Slides，并结合 Gamma、Excalidraw 等插件生成内容。
-
-- **技术看点**：项目采用“每个插件一个独立目录”的组织方式，并以 `.cursor-plugin/plugin.json` 作为统一清单入口，便于扩展和市场发现。大量第三方插件围绕远程 MCP 服务提供 OAuth、服务端位置和可选凭据配置，近期提交也持续修正这些集成细节。
-
-- **近期动向与发展方向**：最近提交非常活跃，重点集中在扩充插件数量和修复第三方服务集成：新增了 Greenhouse、`dyl-stack` 等插件，并持续调整 X、Zoom、HubSpot、Google Drive、eToro、PostHog 等插件的认证、工具命名和 server placement。20 条提交中包含多次合并请求，说明官方维护和外部贡献同时存在；演进方向明显偏向覆盖更多企业 SaaS，并降低 OAuth 配置和 MCP 工具变更带来的使用成本。
-
-- **同类对比**：暂无明显同类对标。它更接近 Cursor 官方插件市场的规范仓库和集成目录，而不是单一 MCP 服务或通用 Agent 框架。
-
-- **注意事项**：项目创建于 2026 年 1 月，当前已有 9266 个 Stars、875 个 Forks 和 174 个开放 Issue，但贡献者数量为 21，说明关注度较高、维护仍相对集中。第三方服务插件通常依赖各自的 OAuth、API 权限或远程 MCP 服务，实际可用性会受供应商接口和凭据配置影响；近期多次出现工具重命名、认证字段调整和 server placement 修复，升级时应检查插件 README 与 manifest，避免配置不兼容。README 主要是插件索引，单个插件的安装和权限说明需要进一步查看对应目录。
-
-- **GitHub**：[cursor/plugins](https://github.com/cursor/plugins)### ✨ cursor/plugins (9266★)
-
-> **一句话**：把 Cursor 的开发工作流、企业 SaaS、办公协作和金融服务接入整理成可安装的插件目录，让 AI 编程代理能够直接调用这些服务完成具体任务。
-
-- **它是什么**：这是 Cursor 官方插件规范和插件集合仓库，每个插件都是独立目录，并通过 `.cursor-plugin/plugin.json` 描述插件元数据。内容覆盖两类能力：一类是代码开发与代理工作流，例如 `cursor-sdk`、`orchestrate`、`pr-review-canvas`；另一类是 Gmail、Google Drive、Salesforce、GitHub、Zoom、HubSpot 等服务的远程 MCP 集成。
-
-- **能解决什么痛点**：开发者不必为每个 SaaS 服务单独查找 MCP 配置、认证方式和 Cursor 使用说明。团队也可以用统一的插件清单和 manifest 管理代码审查、文档处理、并行代理、CRM 查询等重复性工作流。
-
-- **适合谁用**：使用 Cursor 编写代码、做代码审查或构建 Agent 工作流的开发者；需要让 AI 访问企业邮箱、日历、CRM、会议记录、财务系统或营销平台的工程团队。
-
-- **怎么上手**：README 只展示插件目录和市场描述，未提供统一的安装命令或最小代码示例；可先进入目标插件目录查看其 `.cursor-plugin/plugin.json` 和对应 README。文档未提供快速上手示例。
-
-- **可以用在哪些场景**：
-  - 在 Cursor 中连接 GitHub、Linear 类似的研发协作服务，查询 Issue、管理 Pull Request 并辅助 Actions 或代码审查。
-  - 让销售或客户成功团队通过 Cursor 搜索 Salesforce、HubSpot、Intercom 中的客户、交易和工单信息。
-  - 在编写方案或汇报材料时，读取 Google Drive、Docs、Sheets、Slides，并结合 Gamma、Excalidraw 等插件生成内容。
-
-- **技术看点**：项目采用“每个插件一个独立目录”的组织方式，并以 `.cursor-plugin/plugin.json` 作为统一清单入口，便于扩展和市场发现。大量第三方插件围绕远程 MCP 服务提供 OAuth、服务端位置和可选凭据配置，近期提交也持续修正这些集成细节。
-
-- **近期动向与发展方向**：最近提交非常活跃，重点集中在扩充插件数量和修复第三方服务集成：新增了 Greenhouse、`dyl-stack` 等插件，并持续调整 X、Zoom、HubSpot、Google Drive、eToro、PostHog 等插件的认证、工具命名和 server placement。20 条提交中包含多次合并请求，说明官方维护和外部贡献同时存在；演进方向明显偏向覆盖更多企业 SaaS，并降低 OAuth 配置和 MCP 工具变更带来的使用成本。
-
-- **同类对比**：暂无明显同类对标。它更接近 Cursor 官方插件市场的规范仓库和集成目录，而不是单一 MCP 服务或通用 Agent 框架。
-
-- **注意事项**：项目创建于 2026 年 1 月，当前已有 9266 个 Stars、875 个 Forks 和 174 个开放 Issue，但贡献者数量为 21，说明关注度较高、维护仍相对集中。第三方服务插件通常依赖各自的 OAuth、API 权限或远程 MCP 服务，实际可用性会受供应商接口和凭据配置影响；近期多次出现工具重命名、认证字段调整和 server placement 修复，升级时应检查插件 README 与 manifest，避免配置不兼容。README 主要是插件索引，单个插件的安装和权限说明需要进一步查看对应目录。
-
-- **GitHub**：[cursor/plugins](https://github.com/cursor/plugins)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：AI 编程工具领域的高影响力组织，拥有广泛开发者关注度和活跃生态。
-**技术栈偏好**：以 TypeScript 为主、Python 为辅，侧重插件系统、开发者工具与 AI 应用集成。
-**核心领域**：聚焦 AI 辅助编程、代码编辑器及开发者生产力生态。
-
----
-
-### ✨ 0x0funky/agent-sprite-forge (15067★)
+### ✨ 0x0funky/agent-sprite-forge (15667★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -109,179 +49,35 @@
 
 ---
 
-### ✨ OpenBMB/VoxCPM (37249★)
+### ✨ KeygraphHQ/shannon (44416★)
 
-> **一句话**：VoxCPM2 让开发者输入多语言文本、声音描述或一小段参考音频，就能生成带有语气、情绪和音色特征的自然语音。
+> **一句话**：Shannon Lite 会读取你的 Web 应用源码，启动真实运行环境并自动尝试利用攻击路径，最后只把能复现的漏洞写进报告。
 
-- **它是什么**：VoxCPM 是一个不依赖离散语音 Tokenizer 的文本转语音系统，通过端到端扩散自回归架构直接生成连续语音表示。最新的 VoxCPM2 是基于 MiniCPM-4 的 20 亿参数模型，支持 30 种语言、自然语言声音设计、可控声音克隆，以及 48kHz 音频输出。
+- **它是什么**：Shannon Lite 是 Keygraph 开源的白盒 AI 渗透测试 CLI，面向 Web 应用和 API。它会结合源码分析、浏览器自动化和命令行工具，先识别可能的攻击面，再执行真实 PoC 验证，最终生成包含证据和修复建议的 Markdown 报告。项目强调“proof-by-exploitation”，也就是不只给出静态猜测，而是尽量证明漏洞确实可被利用。
 
-- **能解决什么痛点**：传统 TTS 往往需要单独的语音标签、复杂的音色配置或较长的参考音频，难以同时控制音色、语速、情绪和表达方式。VoxCPM2 可以通过文字描述设计新声音，也可以用短音频进行音色克隆，并支持参考音频加转写文本的高保真续接式克隆。
+- **能解决什么痛点**：很多团队一年才做一次人工渗透测试，但代码每天都在变，CI/CD 过程中很容易把认证绕过、IDOR、SSRF、注入等问题带到线上。Shannon Lite 适合在发布前对自己拥有源码和授权测试的应用做一次本地自动化安全验证，减少“扫描器报了一堆疑似问题但没人知道哪个是真的”的情况。
 
-- **适合谁用**：适合需要在 Python 或 CUDA 环境中集成多语言 TTS、声音克隆和流式合成的 AI 应用开发者。也适合搭建配音、视频翻译、语音助手或有声内容生产服务的团队，但需要具备模型部署和 GPU 推理经验。
+- **适合谁用**：适合负责 Web/API 安全验证的 AppSec 工程师、安全研究员，以及希望在发布前自查高危漏洞的后端或全栈团队。它要求能访问目标应用源码，并且要有明确授权测试环境，因此不适合拿来扫未知公网目标。
 
-- **怎么上手**：先执行 `pip install voxcpm`，然后使用 `VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)` 加载模型，再调用 `model.generate(text="Hello, welcome to VoxCPM2!", seed=42)` 生成语音。
+- **怎么上手**：`npx @keygraph/shannon setup`，配置完成后可用 `npx @keygraph/shannon start -u https://your-app.com -r /path/to/your-repo` 对指定应用和源码仓库发起测试。
 
-- **可以用在哪些场景**：
-  - 为视频翻译、课程和短视频批量生成多语言配音，并通过参考音频保持同一角色音色。
-  - 在客服、语音助手或互动角色应用中，根据文本描述生成不同年龄、性别、语气和情绪的角色声音。
-  - 在播客、有声书和游戏对白制作中，用 48kHz 输出和参考音频续接生成更接近原声的长段语音。
+- **可以用在哪些场景**：发布前对内部 Web 应用做白盒渗透测试；对 API 服务验证认证绕过、越权、SSRF、注入等 OWASP 常见风险；在修复漏洞后重新运行扫描，确认报告中的可利用路径是否仍然存在。
 
-- **技术看点**：项目采用 Tokenizer-Free 的连续语音生成路线，减少离散语音编码对音质和表达细节的约束；VoxCPM2 通过 AudioVAE V2 直接输出 48kHz 音频，并提供标准 PyTorch、Nano-vLLM 和 vLLM-Omni 推理路径，兼顾原型开发与高并发服务部署。
+- **技术看点**：项目采用多 Agent 流程，把源码预侦察、运行时侦察、专项漏洞分析、真实利用和报告生成拆成独立阶段。运行侧依赖 Docker worker 隔离执行环境，目标仓库以只读方式挂载，并支持认证流程、TOTP、邮箱登录、扫描范围和报告过滤等配置。
 
-- **近期动向与发展方向**：最近 20 条提交主要集中在 Docker 化部署和反向代理兼容性，包括健康检查、HTTPS 转发头、卷挂载、`.dockerignore` 和配置清理，说明项目正从模型发布扩展到更稳定的服务化落地。同时，项目持续补充 llama.cpp-omni、audio.cpp、视频配音翻译等生态集成，并加入权重安全加载、LoRA 配置自动发现、随机种子和时间戳对齐等实用能力。近期开发表现活跃，提交涉及核心维护者和外部贡献者；当前 32 位贡献者、117 个 Open Issues 也表明社区规模较大但仍有较多待处理事项。
+- **近期动向与发展方向**：最近提交非常活跃，5 月到 6 月持续合入功能和安全改进。重点集中在认证扫描能力、预检安全边界、Docker worker 网络行为、报告交付结构、AI provider 支持和依赖 CVE 修复上；同时 README 和文档也在更新，说明项目还处在快速产品化和安全边界打磨阶段。
 
-- **同类对比**：README 未明确列出直接对标的 TTS 项目。其差异化重点不在单一语言或固定音色合成，而在 Tokenizer-Free 架构、自然语言 Voice Design、可控克隆、30 语言支持和 48kHz 输出；部署层面则提供 Nano-vLLM 与 vLLM-Omni 适配，而不是只提供本地推理脚本。
+- **同类对比**：README 主要对比的是自家的 Shannon Lite 与 Shannon Pro。Lite 是 AGPL-3.0 的本地白盒 CLI，需要源码访问；Pro 则面向企业平台，提供黑盒/白盒测试、代码解析 SAST、CI/CD gating、漏洞生命周期管理、修复验证和企业部署能力。
 
-- **注意事项**：上手需要 Python 3.10 至 3.12、PyTorch 2.5 及以上和 CUDA 12.0 及以上，2B 参数模型与 48kHz 生成对显存和推理性能有一定要求。项目创建于 2025 年 9 月，已获得 37249 Stars，但仍有 117 个开放 Issue，功能和部署配置仍在快速演进；近期 Docker、环境变量、代理和部署文件多次修订，升级时应检查 README、部署配置及依赖版本。声音克隆还涉及被克隆者授权、隐私和滥用风险，生产环境需要建立音频授权和内容审核机制。
+- **注意事项**：Shannon Lite 会主动执行 exploit，只能用于自己拥有或明确授权的环境，README 也明确警告不要对生产系统随意运行。项目创建时间较新但 Star 很高、近期更新频繁、Open Issues 只有 11 个，热度和维护节奏都强；不过贡献者数量为 8，核心开发可能仍较集中，且这类 AI 渗透测试工具对 Docker、Node.js、AI provider 凭据和目标应用可运行性都有要求，上手成本不算低。许可证为 AGPL-3.0，商业集成前需要留意合规。
 
-- **GitHub**：[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
+- **GitHub**：[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
 
 #### 开发者 / 组织速览
 
-**技术影响力**：中国开源大模型领域的重要组织，在语音、智能体与多模态方向拥有较高社区影响力。
-**技术栈偏好**：以 Python 和 Jupyter Notebook 为主，偏好深度学习、大模型训练推理及智能体系统开发。
-**核心领域**：聚焦基础模型、语音生成、多模态理解、智能体与通向 AGI 的系统研究。
-
----
-
-### ✨ pbakaus/impeccable (70114★)
-
-> **一句话**：把设计规范、页面审查和浏览器迭代流程装进 AI 编程助手，让它从“能写出页面”进一步变成“能持续改好页面”。
-
-- **它是什么**：Impeccable 是面向 AI coding agent 的前端设计语言和工作流，安装后通过 `/impeccable  ` 执行页面设计与审查任务。它提供 `init`、`shape`、`critique`、`audit`、`polish`、`live`、`generate` 等命令，能写入 `PRODUCT.md` 保存产品背景，并结合 `DESIGN.md`、浏览器实时迭代和 61 条确定性检测规则约束生成结果。
-
-- **能解决什么痛点**：AI 经常生成结构相似的 SaaS 页面，例如大量使用 Inter、紫蓝渐变、层层嵌套的卡片和圆角图标块，导致界面缺乏辨识度。它还可以检查无障碍、响应式、性能、文本溢出、错误状态等容易被一次性代码生成遗漏的问题，并通过 live 模式在浏览器中迭代视觉方案。
-
-- **适合谁用**：使用 Claude Code、Cursor、Codex CLI、GitHub Copilot、Gemini CLI、Grok Build 等 AI 编程工具开发 React、Vue 或其他前端项目的开发者。尤其适合需要让 AI 持续维护设计系统、统一页面风格，或在交付前进行前端质量审查的个人和团队。
-
-- **怎么上手**：在项目根目录运行 `npx impeccable install`，然后在 AI 编程工具中执行 `/impeccable init`。
-
-- **可以用在哪些场景**：
-  - 为内部管理后台、设置页和数据工作台统一排版、颜色、间距和组件使用规则。
-  - 对营销落地页、博客首页或产品详情页执行 `critique`、`polish` 和 `adapt`，检查视觉层级与移动端适配。
-  - 在结账、注册、表单等关键流程中使用 `harden` 和 `audit`，补齐错误处理、空状态、国际化和可访问性问题。
-
-- **技术看点**：项目将产品事实、视觉方向和可复用设计系统分别沉淀到 `PRODUCT.md` 与 `DESIGN.md`，减少 AI 把业务约束误当成视觉偏好的问题。CLI 和浏览器扩展中的确定性检测不依赖 LLM 或 API Key，并支持多种 AI harness 的原生 hooks、项目级安装和全局安装。
-
-- **近期动向与发展方向**：项目近期活跃度很高，最近 20 条提交主要集中在 2026 年 9 月的 bug 修复、测试增强和 live/generate/bake 流程完善，而不是大规模新增功能。重点包括修复嵌套 `.gitignore`、当前用户误报更新、Tailwind spinner 规则误判、CSS 选择器锚定、开发服务器退出与 HTTPS 响应，以及让规则记录实际触发宽度；这表明项目正在从设计指导集合，继续演进为带浏览器执行、规则检测和可回滚变体生成的工程化质量工具。54 名贡献者、41 个开放 issue 和持续的 Dependabot 更新也说明社区已有一定规模，但仍处于快速打磨阶段。
-
-- **同类对比**：README 明确提到 Anthropic 的 `frontend-design` skill，Impeccable 是在其基础上发展起来的。相比主要提供设计指导的 `frontend-design`，Impeccable 增加了 `PRODUCT.md` 初始化流程、较完整的设计操作命令、61 条无需 LLM 的检测规则，以及 live 浏览器迭代和生成变体能力。
-
-- **注意事项**：项目创建于 2025 年 11 月，虽然已获得 7 万以上 Stars，但发展时间较短，命令、hooks、各 AI 工具的安装方式仍可能快速变化。首次使用需要处理不同 harness 的项目信任、hook 审批和技能目录配置；Codex、Grok Build、Hermes 等工具还分别有额外的信任或启用步骤。README 覆盖的安装渠道和平台较多，文档信息量大，但实际落地前仍应确认目标工具的版本要求、项目级与全局安装范围，以及是否会与现有 skill 或 hook 重复。提交记录主要是修复和兼容性工作，暂未看到会改变核心使用方式的重大重构，但更新频繁意味着应在团队中固定版本或定期验证升级影响。
-
-- **GitHub**：[pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：长期活跃的创意技术开发者，曾创建 jQuery UI，代表项目在 GitHub 获得广泛关注。
-**技术栈偏好**：以 JavaScript 为主、HTML 为辅，偏好 Web 前端与浏览器交互技术。
-**核心领域**：聚焦 Web 创意开发、用户界面与网页交互体验。
-
----
-
-### ✨ BitterSecurity/Decepticon (32390★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Autonomous Hacking Agent for Red Team
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-
----
-
-### ✨ infiniflow/ragflow (87456★)
-
-> **一句话**：RAGFlow 把文档解析、分块、检索、重排、引用溯源和 Agent 工作流整合在一起，用来把企业里的 PDF、Word、表格、网页等复杂资料变成可被大模型可靠调用的知识上下文。
-
-- **它是什么**：RAGFlow 是一个开源 RAG 引擎，核心目标是为大模型应用提供可落地的知识检索与上下文层。它内置深度文档理解、模板化分块、引用溯源、多路召回与重排，并开始把 RAG 能力和 Agent、MCP、代码执行器、多渠道聊天接入结合起来。README 中也提供了云服务和 Docker 自托管两种使用方式。
-
-- **能解决什么痛点**：很多 RAG 项目卡在“文档进来以后质量不可控”：PDF 多栏排版、图片、表格、扫描件、简历等格式容易解析错，后续检索和回答就会失真。RAGFlow 重点处理复杂文档解析、可解释分块和引用溯源，适合需要让回答能追到原文依据的知识库场景。
-
-- **适合谁用**：适合正在做企业知识库、智能客服、文档问答、内部搜索的 AI 应用开发团队。也适合需要自托管 RAG 平台、并希望接入多种 LLM、Embedding 模型和企业数据源的后端工程师或 AI 平台团队。
-
-- **怎么上手**：README 推荐使用 Docker Compose 启动预构建镜像：`git clone https://github.com/infiniflow/ragflow.git && cd ragflow/docker && git checkout v0.26.4 && docker compose -f docker-compose.yml up -d`
-
-- **可以用在哪些场景**：搭建公司内部文档问答系统，让员工查询制度、产品文档、项目资料时能看到引用来源；处理大量 PDF、Word、Excel、网页和扫描件，构建可检索的行业知识库；把 RAGFlow 接到 Feishu、Discord、Telegram、Line 等聊天渠道，做面向团队或客户的知识助手。
-
-- **技术看点**：项目强调“DeepDoc”深度文档理解和模板化分块，重点不只是向量检索，而是把复杂文档解析、分块可视化、引用溯源、重排和 Agent 工作流放在同一套系统里。近期提交显示部分数据集导航、知识编译、结构图等能力正在迁移到 Go，说明后端架构仍在持续演进。
-
-- **近期动向与发展方向**：最近 20 条提交全部集中在 2026-08-12，开发非常活跃，内容以 Go 迁移、Agent 能力、文档解析质量、PDF 布局修复、ingestion 管线和测试补强为主。可以看出项目近期重点不是单纯加 UI，而是在把核心知识库与解析链路做得更稳定，同时增强 Agent 工具和多数据源处理能力。
-
-- **同类对比**：README 没有直接点名对标竞品。就定位看，它不是只提供一个向量库或轻量 RAG SDK，而是更接近一套完整的 RAG 应用引擎，覆盖文档摄取、解析、检索、问答、Agent 和自托管部署。
-
-- **注意事项**：项目 Stars 很高、贡献者达到 714 人，社区热度和迭代速度都强，但 Open Issues 有 1879 个，说明使用场景复杂，生产落地前需要充分验证自己的文档类型和部署环境。自托管要求不低，README 建议至少 4 核 CPU、16GB RAM、50GB 磁盘，Docker 镜像主要面向 x86，ARM64 需要自行构建。项目创建于 2023 年底，迭代很快，近期又有 Go 迁移和管线调整，升级时应关注 release notes 和配置兼容性。
-
-- **GitHub**：[infiniflow/ragflow](https://github.com/infiniflow/ragflow)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：在开源社区具备显著影响力，核心项目 `ragflow` 拥有极高星标，说明其在同类技术方向中处于头部位置。
-**技术栈偏好**：以 C++ 和 Go 为主，辅以 MDX 文档体系，整体偏向高性能后端、基础设施与工程化交付。
-**核心领域**：主要聚焦于 RAG、检索增强生成与相关数据/知识管理平台。
-
----
-
-### ✨ thisnick/agent-wechat (5802★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：Paused. Updates: thisnick.me/updates
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)
-
-
----
-
-### ✨ coreyhaines31/marketingskills (52351★)
-
-> **一句话**：把转化率优化、文案、SEO、广告、数据分析和增长策略整理成一套可被 Claude Code、Codex、Cursor 等 AI Agent 按需调用的营销工作流。
-
-- **它是什么**：项目以 Markdown 技能文件为核心，为 AI Agent 提供营销领域的知识、判断框架和执行步骤。技能覆盖产品营销、CRO、文案编辑、AI SEO、竞品分析、广告、邮件、定价、用户研究、留存和销售等方向，并通过 `product-marketing` 等基础技能共享产品、受众和定位上下文。
-
-- **能解决什么痛点**：营销任务交给通用 AI 时，输出容易停留在泛泛的标题建议或增长清单，缺少用户研究、证据判断、转化路径和渠道约束；该项目把这些流程固化为可复用的技能。对于同时使用多个 AI 编程 Agent 的团队，也不必为 Claude Code、Codex、Cursor 和 Windsurf 分别维护一套营销提示词。
-
-- **适合谁用**：适合技术型营销人员、SaaS 创始人和需要独立完成落地页、SEO、广告及生命周期营销的产品团队。也适合已经在使用 Claude Code、OpenAI Codex、Cursor 或 Windsurf，希望让 Agent 直接参与营销执行的开发者。
-
-- **怎么上手**：README 提供的是 Agent Skills 规范和目录说明，当前素材未提供明确的安装命令或最小代码示例；文档未提供快速上手示例。
-
-- **可以用在哪些场景**：
-  - 为 SaaS 官网或产品落地页梳理定位、改写文案并进行 CRO 检查。
-  - 审核 Google Ads、Meta 广告和广告素材，避免仅根据表面指标得出错误结论。
-  - 为 AI 搜索引擎优化内容，分析如何增加被 ChatGPT 等系统引用的可能性，并配合传统 SEO、结构化数据和程序化页面建设。
-  - 设计注册后 onboarding、取消订阅挽回、定价页、付费墙和生命周期邮件等转化流程。
-
-- **技术看点**：项目选择与 Agent Skills spec 兼容的 Markdown 文件作为分发单元，降低了对特定模型或运行时的绑定；技能之间通过 Related Skills 和共享上下文形成依赖网络，而不是彼此孤立的提示词。仓库还通过 CI 校验技能文件、版本号以及 `marketplace.json`、`plugin.json` 和 README 的同步，说明其正在按可发布插件的方式维护内容。
-
-- **近期动向与发展方向**：项目近期非常活跃，2026 年 10 月 1 至 2 日连续合并多项变更，重点从单纯扩充营销技能转向 AI 搜索和可验证营销流程，包括 LinkedIn AI 引用、AI SEO 的定位与共识分析、AI 文案特征黑名单、竞品证据纪律、销售战斗卡、目录提交和 Google Ads 数据解读。与此同时，项目持续加强 CI 和版本管理，并维护 Converly、Ploy 等 Skill Partner 集成；最近 20 条提交几乎都围绕功能扩展、内容校准和发布流程，暂无明显的大规模架构重构迹象。
-
-- **同类对比**：README 未明确提到竞品或同类项目。其明显定位差异是把营销方法论按 Agent 可调用的技能目录组织起来，并同时兼容 Claude Code、Codex、Cursor、Windsurf 等多个支持 Agent Skills 的环境，而不是提供独立的营销 SaaS 界面。
-
-- **注意事项**：项目创建于 2026 年 1 月 15 日，但已经达到 52351 Stars、7876 Forks，且有 149 个 Open Issues；这说明传播速度和使用关注度很高，但也意味着内容质量、兼容性和 issue 处理压力仍需持续观察。项目依赖大量 Markdown 方法论，实际效果会受 Agent 模型能力、产品上下文完整度和用户执行质量影响，不能把技能文件当作确定性的营销结论。近期频繁增加 AI SEO、广告和销售相关规则，并要求同步多个元数据文件，升级时应关注版本校验、技能触发条件和工作流行为变化。
-
-- **GitHub**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：以高星开源技能库和独立 SaaS 实践为核心，在开发者工具、营销技术与创业社区具备较强影响力
-**技术栈偏好**：主要使用 JavaScript、TypeScript，偏好 Web 开发、表单产品与 SaaS 工具构建
-**核心领域**：聚焦 SaaS 创业、开发者技能开源、产品营销与增长，兼顾网络安全实践**技术影响力**：以高星开源技能库和独立 SaaS 实践为核心，在开发者工具、营销技术与创业社区具备较强影响力
+**技术影响力**：Keygraph 是一个新兴但影响力突出的开源 AI 安全组织，核心项目 shannon 获得高关注，已在 AppSec 社区形成明显声量。
+**技术栈偏好**：技术栈以 TypeScript 为主，辅以 PHP 和 HTML，偏向构建 AI 驱动的安全测试平台、验证基准与 Web 安全相关工具。
+**核心领域**：主要聚焦于 AI Pentester、应用安全测试、漏洞验证与更广义的 AppSec 自动化平台。
 
 ---
 
@@ -306,6 +102,41 @@
 **技术影响力**：在开源数据与文档智能领域具备较强社区号召力，依托高星项目形成了较高的技术可见度与行业影响。
 **技术栈偏好**：明显以 Python 为主，技术方向集中在数据处理、文档解析、布局分析与相关智能工具链。
 **核心领域**：主要聚焦开放数据集、PDF/文档抽取、版面理解与文档智能应用。
+
+---
+
+### ✨ soxoj/maigret (34118★)
+
+> **一句话**：输入一个用户名，Maigret 会到 3000+ 个网站查找对应账号，并把公开资料、关联链接和报告整理成一份 OSINT 档案。
+
+- **它是什么**：Maigret 是一个 Python 编写的用户名 OSINT 项目，核心能力是根据用户名在大量网站上检测账号是否存在，并抓取公开页面中的可用信息。它不要求 API Key，默认会检查流量排名较高的 500 个站点，也可以用 `-a` 扫描全部站点，或按国家、类别等标签筛选。结果可以导出为 HTML、PDF、JSON、CSV、TXT、XMind、交互式图谱等格式，并提供 Web UI 浏览搜索结果。
+
+- **能解决什么痛点**：做公开信息调查时，手动在各个平台逐个搜索用户名非常耗时，而且结果容易遗漏；Maigret 把站点检测、资料抓取、报告生成串成了自动流程。对于需要批量判断某个用户名在不同社区、社交平台、论坛是否存在的场景，它能减少大量重复查询和整理工作。
+
+- **适合谁用**：适合做 OSINT、威胁情报、反欺诈、社交媒体分析的安全研究人员和调查分析师。也适合需要把用户名检索能力嵌入自己系统的 Python 开发者。
+
+- **怎么上手**：`pip install maigret && maigret YOUR_USERNAME`
+
+- **可以用在哪些场景**：
+  1. 在安全调查中根据用户名快速梳理目标在社交平台、代码托管、论坛、图片站点等处的公开足迹。
+  2. 在反欺诈或账号风控流程中，检查可疑用户名是否在多个站点存在，并导出结构化结果供后续分析。
+  3. 在内部 OSINT 平台中调用 Maigret Python 库或 CLI，把查询结果转成 JSON、CSV 或图谱页面进行展示。
+
+- **技术看点**：项目维护了一个可自动更新的站点数据库，支持 3000+ 站点，并能按标签筛选、递归搜索发现的新用户名或 ID。它还支持 Tor / I2P、部分反封锁与 CAPTCHA 场景、Web UI 图谱展示，以及可选的 OpenAI 兼容接口 AI 分析模式。
+
+- **近期动向与发展方向**：最近提交非常活跃，6 月下旬连续合入了错误率阈值判断修复、报告路径清理、ASCII 树输出修复、ORCID 支持、站点列表更新等改动。依赖更新主要由 Dependabot 推进，说明项目仍在持续维护基础依赖；同时有多位社区贡献者参与 bug 修复和测试补充，近期重点更偏向稳定性、报告输出细节、站点覆盖和代码清理，而不是大规模架构重写。
+
+- **同类对比**：暂无明显同类对标。
+
+- **注意事项**：项目创建于 2020 年，当前 Stars 超过 3.4 万、贡献者 73 人、近期仍有密集提交，成熟度和活跃度都不错；Open Issues 为 51 个，属于可控范围。使用时要注意合法合规和隐私边界，Maigret 面向公开信息检索，不应被用于骚扰、越权调查或违反平台条款的行为。另一个现实限制是：不同网站的反爬、封锁、页面结构变化会影响检测准确性，报告结果需要人工复核。
+
+- **GitHub**：[soxoj/maigret](https://github.com/soxoj/maigret)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：Soxoj 是 OSINT 社区中具有较高影响力的个人开发者，凭借 Maigret 等高星项目形成了显著的工具传播力。
+**技术栈偏好**：其技术栈以 Python 为主，偏向自动化信息收集、账号识别、数据提取与安全情报工具开发。
+**核心领域**：主要聚焦开源情报、社交账号溯源、反 OSINT 指南与数字身份调查相关方向。
 
 ---
 
@@ -341,31 +172,80 @@
 
 ---
 
-### ✨ obra/superpowers (290463★)
+### ✨ shinyobjectz/raea (9188★)
 
-> **一句话**：它让编码代理先和开发者敲定需求与设计，再按计划、测试和代码审查流程逐步实现软件。
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Superpowers 是一套面向编码代理的开发方法与可组合技能库，会在开发流程的不同阶段触发相应技能。从需求梳理、设计确认和任务拆分，到测试驱动开发、子代理协作、代码审查与分支收尾，都有明确的流程约束。
-- **能解决什么痛点**：代理容易在需求还没讲清楚时就开始写代码，或偏离计划、跳过测试；Superpowers 用设计确认、细化任务和 RED-GREEN-REFACTOR 流程减少这类问题。任务执行中出现重复劳动或修复循环难以推进时，也提供了诊断与分轮复审流程。
-- **适合谁用**：使用 Claude Code、Codex、Cursor、OpenCode 等编码代理进行日常开发的个人开发者与团队；需要让多个代理按任务分工、同时保持计划和审查流程一致的工程团队。
-- **怎么上手**：以 Claude Code 为例，运行 `/plugin install superpowers@claude-plugins-official`；其他编码代理有各自的安装方式，需按 README 分别配置。
-- **可以用在哪些场景**：从模糊需求出发开发一个新功能，先形成并确认设计再拆解实现任务；让子代理按计划并行完成多个工程任务，同时逐项审查；在代理行为异常、重复修改或忽略计划时，分析会话记录并定位问题。
-- **技术看点**：核心设计是把开发方法拆成可组合技能，并通过启动指令让代理按任务自动检查并触发相关流程。它覆盖多个编码代理平台，但安装与钩子机制依赖各平台自身能力，需要分别适配。
-- **近期动向与发展方向**：提交记录显示项目持续发布版本并扩展平台支持，近期覆盖 Devin CLI、Hermes Agent、OpenCode 2.0 和 Muse。开发重点还包括 SDD（规范驱动开发）的计划级工作区、可恢复修复循环，以及 Windows 钩子兼容和跨平台脚本修复；近 20 条记录以 Jesse Vincent 的工作为主，也有少量社区贡献。
-- **同类对比**：README 未明确列出竞品或直接对标项目；其定位区别于单一代码生成插件，重点是把需求设计、实施、测试和审查组织成完整工作流。
-- **注意事项**：需要接受较强的流程约束，特别是需求澄清、设计确认和测试步骤；习惯直接让代理改代码的用户可能觉得流程较重。项目支持多种代理平台，但各平台的安装和钩子行为并不完全相同。项目于 2025-10-09 创建，最近更新日期为 2026-09-23；398 个开放 Issue 说明维护者仍需处理不少反馈，但仅凭数量无法判断问题严重程度。
+- **它是什么**：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[obra/superpowers](https://github.com/obra/superpowers)
+- **GitHub**：[shinyobjectz/raea](https://github.com/shinyobjectz/raea)
 
-#### 开发者 / 组织速览
-
-**技术影响力**：拥有较高社区影响力，代表作在 GitHub 获得大规模关注，具备开源生态号召力
-**技术栈偏好**：偏好 Shell、JavaScript 与 TypeScript，侧重自动化脚本、开发工具和可扩展技能生态
-**核心领域**：主要聚焦 AI 辅助软件开发、开发者生产力工具与内容处理自动化
 
 ---
 
-### ✨ physicsdolphin/nv-uefi-unlocker (6309★)
+### ✨ hatchet-dev/hatchet (8664★)
+
+> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
+
+- **它是什么**：🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+- **能解决什么痛点**：暂未提供。
+- **适合谁用**：暂未提供。
+- **怎么上手**：文档未提供快速上手示例。
+- **可以用在哪些场景**：暂未提供。
+- **技术看点**：暂未提供。
+- **近期动向与发展方向**：暂无 commit 数据可用。
+- **同类对比**：暂无明显同类对标。
+- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
+
+- **GitHub**：[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
+
+
+---
+
+### ✨ bytedance/deer-flow (81707★)
+
+> **一句话**：DeerFlow 2.0 把搜索、编程、文件操作和多轮任务拆给子代理，在沙箱与长期记忆中持续执行可能耗时数小时的复杂任务。
+
+- **它是什么**：这是一个用 Python 编写的开源 SuperAgent harness，负责协调主代理、子代理、可扩展技能、工具、记忆和沙箱。它不仅能回答问题，还能进行网络研究、调用 MCP 服务、读写工作区文件、运行代码，并通过 Web、IM 渠道或终端工作台接收任务。
+
+- **能解决什么痛点**：面对需要多轮搜索、资料整理、代码执行和文件产出的长任务，普通聊天机器人容易受上下文长度、执行环境和任务中断影响，DeerFlow 提供了沙箱、上下文压缩、长期记忆和子代理协作机制。对于需要反复重试或恢复的自动化流程，它还具备持久化、回滚和取消清理等运行时能力。
+
+- **适合谁用**：适合希望搭建内部研究型 Agent、代码 Agent 或自动化工作流的 Python/LLM 工程师；也适合需要接入 MCP、企业 IM、多个模型供应商和自建 vLLM 服务的团队。
+
+- **怎么上手**：README 推荐在项目根目录运行安装向导：`git clone https://github.com/bytedance/deer-flow.git && cd deer-flow && make setup`，随后按提示配置模型、搜索服务、沙箱和安全选项。
+
+- **可以用在哪些场景**：
+  - 让 Agent 自动检索多个来源，生成带文件附件的行业调研或技术报告。
+  - 在隔离沙箱中执行数据清洗、脚本分析和代码生成，产出可下载的结果文件。
+  - 接入企业 IM 或定时任务系统，处理持续数十分钟到数小时的运维排障、资料汇总和研发任务。
+
+- **技术看点**：项目将子代理、沙箱、长期记忆、上下文工程和技能系统组合成可扩展的 Agent 运行框架，并支持 MCP、LangSmith、Langfuse、Monocle 等工具与追踪能力。模型接入层兼容 OpenAI、OpenRouter、Responses API、vLLM、Codex CLI 和 Claude Code OAuth，适合做多供应商路由和本地模型实验。
+
+- **近期动向与发展方向**：最近 20 条提交中修复类提交明显占多数，重点集中在 MCP 路径重写、Agent 工具批次的循环硬停止、持久化回滚、取消流程、内存后端失败策略和跨平台测试，说明项目正在强化长任务运行的可靠性与边界处理。同时持续加入并行搜索、LightRAG 只读检索、会话归档恢复和按会话选择自定义 Agent 等功能，演进方向从早期 Deep Research 扩展到更完整的生产级 SuperAgent 平台。项目于 2025 年 5 月创建，当前有 409 名贡献者、896 个开放 Issue，且近两天持续提交，社区和维护活动都非常活跃。
+
+- **同类对比**：README 未明确列出竞品；项目更像可自部署、可扩展的 Agent 运行框架，而不是只提供单一搜索流程的 Deep Research 应用。README 明确说明 2.0 是完全重写版本，原 Deep Research 框架仍维护在 `1.x` 分支。
+
+- **注意事项**：上手需要 Python 3.12+、Node.js 22+，通常还要配置模型 API Key、搜索服务和沙箱环境，完整部署复杂度高于普通聊天应用。项目创建时间较短但增长迅速，81707 个 Star、11285 个 Fork 与 896 个开放 Issue 表明关注度很高，同时也意味着版本变化和问题积累都较快。2.0 与 1.x 不共享代码，升级或基于旧版本开发时存在明显的破坏性变更风险；项目具备执行 Bash、写文件和调用外部服务的能力，生产部署前必须按 README 的安全建议限制权限、隔离沙箱并审查模型工具配置。
+
+- **GitHub**：[bytedance/deer-flow](https://github.com/bytedance/deer-flow)
+
+#### 开发者 / 组织速览
+
+**技术影响力**：Bytedance Inc. 在 GitHub 上属于头部级技术组织，凭借高关注度和多款高星项目在 AI 与开发工具社区具备显著影响力。
+**技术栈偏好**：其技术栈以 Python 为核心，辅以 TypeScript 和 Go，明显偏向 AI 研究与应用、桌面工具和高性能服务开发。
+**核心领域**：主要聚焦于 AI Agent、智能交互工具、桌面应用和工程化基础设施。
+
+---
+
+### ✨ physicsdolphin/nv-uefi-unlocker (7300★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
@@ -384,11 +264,11 @@
 
 ---
 
-### ✨ yushui2022/Moltskin-Browser (2923★)
+### ✨ OpenBMB/MiniCPM-o (27934★)
 
 > **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
 
-- **它是什么**：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+- **它是什么**：See, listen, and speak while thinking and acting.
 - **能解决什么痛点**：暂未提供。
 - **适合谁用**：暂未提供。
 - **怎么上手**：文档未提供快速上手示例。
@@ -398,47 +278,4 @@
 - **同类对比**：暂无明显同类对标。
 - **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
 
-- **GitHub**：[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)
-
-
----
-
-### ✨ NousResearch/hermes-agent (242630★)
-
-> **一句话**：一个跑在你的 VPS 或云端、越用越“懂你”的自进化 AI Agent——你在外面用 Telegram 发条消息，它在远程机器上干活，还会把做过的事自动沉淀成可复用的技能。
-
-- **它是什么**：Nous Research 出品的开源 AI Agent（Python 实现，MIT 协议），核心卖点是内置“学习闭环”：完成复杂任务后自动创建技能、技能在使用中自我改进、定期自我整理记忆、用 FTS5 全文检索翻自己的历史会话，并通过 Honcho 做跨会话用户建模。它不绑定任何模型厂商（`hermes model` 一键切 OpenRouter/OpenAI/自有端点），同时提供完整终端 TUI 和消息网关，可从 Telegram、Discord、Slack、WhatsApp、Signal 直接对话。
-- **能解决什么痛点**：一是多数 CLI Agent 是“金鱼记忆”，每次会话从零开始、踩过的坑下次还踩——Hermes 把经验持久化为技能和记忆，跨会话可搜索召回；二是 Agent 绑死在笔记本上、关机就断——Hermes 支持 7 种终端后端（local/Docker/SSH/Singularity/Modal/Daytona/Vercel Sandbox），Daytona/Modal 的 serverless 模式闲时休眠按需唤醒，挂个 5 美元的 VPS 也能 7×24 在线等指令。
-- **适合谁用**：想要一个 7×24 在线私人助理的个人开发者——定时日报、夜间备份、周度审计用自然语言配置，跑在便宜 VPS 上从 Telegram 遥控；以及做工具调用模型训练的研究团队——内置批量轨迹生成和轨迹压缩，直接为训练下一代 function-calling 模型产出数据。
-- **怎么上手**：Linux/macOS/WSL2/Termux 一行命令安装：`curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`，装完运行 `hermes` 进入交互界面，`hermes setup` 跑完整配置向导；想省去收集各家 API key，`hermes setup --portal` 一条命令 OAuth 接入 Nous Portal（300+ 模型 + 搜索/图像/TTS/云浏览器工具网关）。Windows 原生支持 PowerShell 一键安装：`iex (irm https://hermes-agent.nousresearch.com/install.ps1)`。
-- **可以用在哪些场景**：在 5 美元 VPS 上挂一个长期在线的 Telegram 机器人助理，用自然语言配置内置 cron 定时任务，到点把报告推送到任意消息平台；一个 gateway 进程同时接入 Telegram/Discord/Slack/WhatsApp/Signal，跨平台会话连续、支持语音备忘录转文字；批量生成工具调用轨迹并压缩，作为训练数据管线使用。
-- **技术看点**：模型无关架构是基本盘，真正有参考价值的是它的上下文压缩（compaction）工程——按 provider 返回的真实 usage 校准 token 计量而非粗略估算；插件系统带 dual-kind 记忆钩子，支持 MCP 协议做连接健康检查，会话检索用 SQLite FTS5 + LLM 摘要，技能格式兼容 agentskills.io 开放标准。
-- **近期动向与发展方向**：提交非常活跃（最近 20 条横跨 2026 年 8 月中旬至 9 月初），核心维护者 Teknium 高频产出。近期开发重点明显压在上下文压缩的 token 计量精度上：每个 compaction 门控优先读取 provider 真实 usage、加密内容按 0 成本估算、usage 锚点跨数据库重载和进程重启持久化，还配了 token 记账回放测试 harness；其次是可观测性（API 调用日志携带 cache write 数、response id、上游来源）和 CI 质量门禁（PR 自动 diff 公共接口、检测被删除的公开方法）。外部贡献者也有实质修复（如 strict provider 的 tool-result 消息兼容），3334 名贡献者规模下社区参与度相当高。
-- **同类对比**：README 未直接点名竞品，但提供了 `hermes claw migrate` 命令支持从 OpenClaw 一键迁移，说明它承接了 OpenClaw 的用户群；与一般 CLI Agent 的核心差异在于自带学习闭环（技能自动创建与自我改进）和多平台消息网关，且模型接入完全不锁定厂商。
-- **注意事项**：项目 2025 年 7 月才创建，迭代极快且重构频繁（近期提交多次出现 refactor/drop），跟进 main 分支需有应对破坏性变更的准备；Open Issues 超 4 万，以这个体量看积压不小，遇到问题建议先搜 Issue；Windows 原生支持较新，README 自己也承认在收 bug 阶段；安装脚本捆绑的 uv（Rust 写的 Python 包管理器）常被杀软误报为恶意软件，README 提供了 GitHub attestation 验证方法，安全敏感用户对 `curl | bash` 安装方式也需自行评估。文档站点完整（Quickstart/CLI/网关/Termux 指南），README 另有中文、西班牙语、乌尔多语版本，上手资料充足。
-
-- **GitHub**：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-
-#### 开发者 / 组织速览
-
-**技术影响力**：聚焦前沿开源 AI 的高影响力组织，凭借 Hermes 等热门项目在开发者社区拥有较强关注度。
-**技术栈偏好**：以 Python 为主，辅以 TypeScript 和 Jupyter Notebook，侧重 LLM 智能体、函数调用与自演化系统开发。
-**核心领域**：主要聚焦大语言模型应用、自治智能体及 AI 开源基础设施。
-
----
-
-### ✨ togg53192-cmd/jailbreaks (33246★)
-
-> **一句话**：该项目已进入今日 GitHub Trending，但本次暂未成功生成 AI 分析。
-
-- **它是什么**：LIST OF ALL MY JAILBREAKS
-- **能解决什么痛点**：暂未提供。
-- **适合谁用**：暂未提供。
-- **怎么上手**：文档未提供快速上手示例。
-- **可以用在哪些场景**：暂未提供。
-- **技术看点**：暂未提供。
-- **近期动向与发展方向**：暂无 commit 数据可用。
-- **同类对比**：暂无明显同类对标。
-- **注意事项**：AI 分析暂未生成，建议直接查看项目 README 和 Issue 状态。
-
-- **GitHub**：[togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)
+- **GitHub**：[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
